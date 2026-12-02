@@ -43,6 +43,12 @@ assert.ok(count>=35,'Seuil minimal indicatif : les illustrations utiles ont-elle
 
 // Contrats de sens : un dessin ne remplace pas la notion par un schéma générique.
 const expected={
+ '16:24':['prev','next','NULL'],
+ '16:25':['tmp','next','prev'],
+ '16:26':['head','nouveau','prev'],
+ '16:27':['droite','nouveau','next'],
+ '16:28':['gauche','droite','free(victime)'],
+ '16:29':['suite','free(head)','head == NULL'],
  '14:15':['Lire x','Afficher x','Fin'],
  '14:16':['Début ou fin','Entrée / sortie','Décision','Oui','Non'],
  '14:17':['Document','Sous-processus','Annotation','Raccord sur page','Raccord autre page','Base de données'],
