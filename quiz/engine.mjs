@@ -53,14 +53,14 @@ function linkCourse(q){
 }
 function renderMenu(){
  const running=progress.current&&progress.current.questionIds?.length;
- const themeNames={argc:'argc et argv',stdarg:'stdarg.h et fonctions variadiques'};
+ const themeNames={argc:'argc et argv',stdarg:'stdarg.h et fonctions variadiques',arbres:'Arbres binaires en C'};
  const themeIds=[...new Set(bank.map(q=>q.family))];
  const themeLabel=id=>themeNames[id]||id;
  const timingControl=isAccountActive()?
   '<p class="quiz-muted quiz-timing-note">Le moment d’affichage des corrigés se règle dans l’onglet Compte.</p>':
   '<label for="quizFeedbackMode">Afficher les réponses et explications'+
   '<select id="quizFeedbackMode"><option value="immediate">Après chaque question (par défaut)</option><option value="end">À la fin de la session</option></select></label>';
- page('Réviser librement','55 questions sur argc/argv et stdarg.h. Aucune durée ni quantité imposée : termine ta session quand tu veux. '+(useAdaptivePriority()?'Les notions difficiles sont privilégiées.':'Les questions sont tirées au sort sans priorité adaptative.'),
+ page('Réviser librement',bank.length+' questions sur argc/argv, stdarg.h et les arbres binaires. Aucune durée ni quantité imposée : termine ta session quand tu veux. '+(useAdaptivePriority()?'Les notions difficiles sont privilégiées.':'Les questions sont tirées au sort sans priorité adaptative.'),
  (running?'<div class="quiz-card"><strong>Session en cours</strong><p>'+Object.keys(progress.current.answers||{}).length+' réponse(s) déjà enregistrée(s).</p><button id="quizResume" class="quiz-primary">Reprendre</button></div>':'')+
  '<div class="quiz-card quiz-start"><div class="quiz-theme-container"><p class="quiz-theme-heading">Thèmes à réviser (un ou plusieurs)</p>'+
  '<details class="quiz-theme-dropdown" id="quizThemeDropdown"><summary id="quizThemeSummary">Tous les thèmes</summary>'+
@@ -365,19 +365,21 @@ async function load(){
  try{
   const embeddedPointer=document.getElementById('quiz-argc-bank');
   const embeddedVaria=document.getElementById('quiz-variadic-bank');
-  let pointer,varia;
-  if(embeddedPointer&&embeddedVaria){
+  const embeddedTrees=document.getElementById('quiz-arbres-bank');
+  let pointer,varia,trees;
+  if(embeddedPointer&&embeddedVaria&&embeddedTrees){
    // Le serveur historique ne déploie que index.html : les deux banques y sont intégrées.
    pointer=JSON.parse(embeddedPointer.textContent);
    varia=JSON.parse(embeddedVaria.textContent);
+   trees=JSON.parse(embeddedTrees.textContent);
   }else{
    // Conserve la compatibilité du module source avec un serveur de développement complet.
-   const urls=[new URL('../docs/quiz/vague1/section-09-pointeurs-et-tableaux-c.json',import.meta.url),new URL('questions-variadiques.json',import.meta.url)];
+   const urls=[new URL('../docs/quiz/vague1/section-09-pointeurs-et-tableaux-c.json',import.meta.url),new URL('questions-variadiques.json',import.meta.url),new URL('questions-arbres.json',import.meta.url)];
    const response=await Promise.all(urls.map(url=>fetch(url,{cache:'no-cache'})));
    if(response.some(r=>!r.ok))throw Error('Les fichiers de questions ne sont pas disponibles.');
-   [pointer,varia]=await Promise.all(response.map(r=>r.json()));
+   [pointer,varia,trees]=await Promise.all(response.map(r=>r.json()));
   }
-  bank=combineCandidates(pointer,varia);checkBank(bank);
+  bank=combineCandidates(pointer,varia,trees);checkBank(bank);
   if(progress.current?.questionIds?.some(id=>!findQuestion(id)))progress.current=null;
  }catch(e){error=e.message||String(e)}
  loading=false;render();renderAccount();

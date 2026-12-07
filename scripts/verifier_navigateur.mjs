@@ -366,17 +366,19 @@ try{
  assert.equal(await page.locator('#courseSidebar').isVisible(),false,
   'Le sommaire doit être masqué dans Quiz.');
  assert.equal(await page.evaluate(()=>document.body.dataset.fullpage),'true');
- assert.match(await page.locator('#quiz .quiz-app').innerText(),/55 questions sur argc\/argv et stdarg\.h/);
+ assert.match(await page.locator('#quiz .quiz-app').innerText(),/97 questions sur argc\/argv, stdarg\.h et les arbres binaires/);
  assert.doesNotMatch(await page.locator('#quiz .quiz-app').innerText(),/VERSION TEST|relecture pédagogique|ne constituent pas une certification/,
   'La page publique ne doit plus prétendre que les questions restent en relecture.');
  assert.equal(await page.locator('#quizCount').count(),0,'Le choix imposé de 5/10/20 questions doit être absent.');
  const themes=page.locator('input[name="quizTheme"]');
- assert.equal(await themes.count(),2,'Deux thèmes doivent être proposés séparément.');
- assert.equal(await page.locator('input[name="quizTheme"]:checked').count(),2,'Les deux thèmes sont sélectionnés par défaut.');
+ assert.equal(await themes.count(),3,'Trois thèmes doivent être proposés séparément.');
+ assert.equal(await page.locator('input[name="quizTheme"]:checked').count(),3,'Les trois thèmes sont sélectionnés par défaut.');
  assert.equal(await page.locator('#quizThemeDropdown').getAttribute('open'),null,
   'La liste déroulante doit être repliée par défaut.');
- assert.match(await page.locator('#quizThemeSummary').innerText(),/Tous les thèmes \(2\)/);
+ assert.match(await page.locator('#quizThemeSummary').innerText(),/Tous les thèmes \(3\)/);
  await page.locator('#quizThemeSummary').click();
+ await page.locator('#quizThemeSearch').fill('arbres');
+ assert.equal(await page.locator('.quiz-theme-selection label:visible').count(),1);
  await page.locator('#quizThemeSearch').fill('argc');
  assert.equal(await page.locator('.quiz-theme-selection label:visible').count(),1,
   'La recherche doit filtrer les thèmes sans perdre les choix.');
@@ -385,6 +387,7 @@ try{
   'Une recherche sans résultat doit être signalée.');
  await page.locator('#quizThemeSearch').fill('');
  await themes.nth(1).uncheck();
+ await themes.nth(2).uncheck();
  assert.match(await page.locator('#quizThemeSummary').innerText(),/argc et argv/);
  assert.match(await page.locator('.quiz-question-count').innerText(),/25 questions disponibles/);
  await page.locator('#quizThemeNone').click();
@@ -393,9 +396,9 @@ try{
  assert.ok(await page.locator('#quizThemeError').isVisible(),'Aucun quiz ne doit démarrer sans thème.');
  await page.locator('#quizThemeSummary').click();
  await page.locator('#quizThemeAll').click();
- assert.equal(await page.locator('input[name="quizTheme"]:checked').count(),2,
+ assert.equal(await page.locator('input[name="quizTheme"]:checked').count(),3,
   'Tout sélectionner doit cocher tous les thèmes.');
- assert.match(await page.locator('.quiz-question-count').innerText(),/55 questions disponibles/);
+ assert.match(await page.locator('.quiz-question-count').innerText(),/97 questions disponibles/);
  await page.locator('#quizThemeSummary').click();
  await page.screenshot({path:'apercus/quiz-menu-bureau.png'});
  await page.locator('#quizStart').click();
@@ -405,7 +408,7 @@ try{
  assert.ok(desktopNavQuestion&&desktopQuestionTitle&&desktopQuestionTitle.y>=desktopNavQuestion.y+desktopNavQuestion.height-2,
   'Le titre de la question empiète sur la navigation sur ordinateur.');
  await page.screenshot({path:'apercus/quiz-question-bureau.png'});
- assert.deepEqual(await page.evaluate(()=>JSON.parse(localStorage.getItem('holberton-quiz-guest-v1')).current.family),['argc','stdarg'],
+ assert.deepEqual(await page.evaluate(()=>JSON.parse(localStorage.getItem('holberton-quiz-guest-v1')).current.family),['argc','stdarg','arbres'],
   'La sélection de plusieurs thèmes doit être enregistrée.');
  assert.equal(await page.locator('#quiz .quiz-choice').count()>=4,true);
  assert.ok(await page.locator('#quizDontKnow').isVisible(),'Je ne sais pas doit être disponible pour chaque question.');
@@ -505,7 +508,7 @@ try{
   const argc=JSON.parse(document.getElementById('quiz-argc-bank').textContent);
   const stdarg=JSON.parse(document.getElementById('quiz-variadic-bank').textContent);
   const id=session.questionIds[session.cursor];
-  const q=[...argc.questions,...stdarg.questions].find(item=>item.id===id);
+  const q=[...argc.questions,...stdarg.questions,...JSON.parse(document.getElementById('quiz-arbres-bank').textContent).questions].find(item=>item.id===id);
   if(!q)throw Error('Question introuvable pour la vérification de notation.');
   return {id,correct:q.correct_option_ids,order:session.optionOrder[id]};
  });
@@ -571,7 +574,7 @@ try{
   const current=JSON.parse(localStorage.getItem('holberton-quiz-guest-v1')).current;
   const argc=JSON.parse(document.getElementById('quiz-argc-bank').textContent);
   const varia=JSON.parse(document.getElementById('quiz-variadic-bank').textContent);
-  const q=[...argc.questions,...varia.questions].find(q=>q.id===current.questionIds[0]);
+  const q=[...argc.questions,...varia.questions,...JSON.parse(document.getElementById('quiz-arbres-bank').textContent).questions].find(q=>q.id===current.questionIds[0]);
   return q.options.find(option=>!q.correct_option_ids.includes(option.id)).id;
  });
  await page.locator('#quiz .quiz-choice input[value="'+wrong+'"]').check();
@@ -602,7 +605,7 @@ try{
   const p=JSON.parse(localStorage.getItem('holberton-quiz-guest-v1')).current;
   const a=JSON.parse(document.getElementById('quiz-argc-bank').textContent);
   const v=JSON.parse(document.getElementById('quiz-variadic-bank').textContent);
-  const q=[...a.questions,...v.questions].find(q=>q.id===p.questionIds[0]);
+  const q=[...a.questions,...v.questions,...JSON.parse(document.getElementById('quiz-arbres-bank').textContent).questions].find(q=>q.id===p.questionIds[0]);
   return q.options.find(o=>!q.correct_option_ids.includes(o.id)).id;
  });
  await page.locator('#quiz .quiz-choice input[value="'+endWrong+'"]').check();
