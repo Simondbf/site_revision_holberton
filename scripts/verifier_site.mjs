@@ -100,7 +100,7 @@ assert.ok(extra['16:20']?.example?.includes('#ifndef POINT_H') && extra['16:20']
  'Include guards absents');
 assert.ok(html.includes('case 19:') && html.includes('case 20:'),
  'Schémas point/flèche et include guards manquants');
-assert.ok(html.includes("['Programmation en C',[5,8,9,10,11,14,16,17]]"),
+assert.ok(html.includes("['Programmation en C',[5,8,9,10,11,14,16,17,18]]"),
  'Le nouveau thème doit apparaître dans la navigation C.');
 for(const [si,ii,term] of [
   [8,26,'fgets()'],[8,27,'strtol()'],[8,28,'Chaîne de format'],[8,29,'EOF'],
@@ -185,3 +185,7 @@ assert.ok(!html.includes('Les coordonnées légales complètes') &&
  'Des avertissements inutiles sont réapparus sur la page À propos.');
 
 console.log('Contrôle réussi : ' + data.sections.length + ' thèmes, ' + total + ' notions, JavaScript valide.');
+
+assert.equal(data.sections[18].title,"Arbres binaires en C");
+assert.equal(data.sections[18].items.length,15);
+for(let i=0;i<15;i++){const k='18:'+i;assert.ok(extra[k].explanation.split('\n\n').length>=3&&extra[k].sources.length>=2&&aide[k].analogy&&aide[k].explained);}
