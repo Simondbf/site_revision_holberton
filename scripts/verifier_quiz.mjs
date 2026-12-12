@@ -17,7 +17,7 @@ assert.ok(bank.some(q=>q.options.length===5),'Questions à cinq propositions att
 assert.ok(bank.some(q=>q.correct_option_ids.length===3),'Variation des bonnes réponses requise');
 assert.ok(bank.some(q=>q.correct_option_ids.length===1)&&bank.some(q=>q.correct_option_ids.length===2));
 assert.equal(checkBank(bank),true);
-assert.equal(Object.keys(help.questions).length,97,'Toutes les questions doivent être reformulées.');
+assert.equal(Object.keys(help.questions).length,124,'Toutes les questions doivent être reformulées.');
 for(const q of bank){
  const explanations=help.questions[q.id];
  assert.ok(explanations?.prompt?.length>=30,'Reformulation absente : '+q.id);
@@ -307,14 +307,16 @@ console.log('Quiz invité : 55 questions candidates / 11 notions, score exact, d
 
 const trees=JSON.parse(readFileSync(new URL('quiz/questions-arbres.json',dir),'utf8'));
 const combined=combineCandidates(argc,varia,trees);
-assert.equal(combined.length,97);
-assert.equal(trees.questions.length,42);
-assert.equal(new Set(trees.questions.map(q=>q.notion_id)).size,15);
+assert.equal(combined.length,124);
+assert.equal(trees.questions.length,69);
+assert.equal(new Set(trees.questions.map(q=>q.notion_id)).size,28);
 assert.deepEqual(embedded('quiz-arbres-bank'),trees);
-assert.equal(selectQuestions(combined,{families:['arbres'],amount:1000}).length,42);
+assert.equal(selectQuestions(combined,{families:['arbres'],amount:1000}).length,49);
 assert.ok(selectQuestions(combined,{families:['arbres'],amount:1000}).every(q=>q.family==='arbres'));
 const treeCourseData=JSON.parse(html.split('<script id="content-data" type="application/json">')[1].split('</script>')[0]);
 const slugTree=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
 const blindTrees=readFileSync(new URL('docs/quiz/relecture-arbres-20261207/QUESTIONS_SANS_CORRIGES.md',dir),'utf8');
 for(const q of trees.questions){const [si,ii]=q.legacy_notion_key.split(':').map(Number),section=treeCourseData.sections[si],item=section.items[ii];assert.equal(q.notion,item.term);assert.equal(q.source_urls[0],'https://revision-hbtn.soleiljaune.be/#cours/'+slugTree(section.title)+'/'+(ii+1)+'-'+slugTree(item.term));assert.equal(q.review_status,'a_verifier');assert.deepEqual(Object.keys(help.questions[q.id].feedback).sort(),q.options.map(o=>o.id).sort());assert.ok(blindTrees.includes(q.id)&&blindTrees.includes(q.prompt));}
-console.log('Arbres : 42 questions, 15 notions, liens et corrections contrôlés.');
+assert.equal(selectQuestions(combined,{families:['complexite'],amount:1000}).length,10);
+assert.equal(selectQuestions(combined,{families:['pensee'],amount:1000}).length,10);
+console.log('Complément : 69 questions, liens et corrections contrôlés.');

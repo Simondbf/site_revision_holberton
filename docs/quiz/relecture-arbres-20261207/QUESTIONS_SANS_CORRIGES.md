@@ -463,3 +463,303 @@ Arbre de racine 9 : 9 a pour enfant gauche 4 ; 9 a pour enfant droit 11 ; 4 a po
 - **D.** 2 → 4 → 6 → 9 → 11
 
 ---
+
+# Complément — Big O et pensée computationnelle
+
+### CMP-12-013-01 — Big O, Omega et Theta — notations asymptotiques
+
+Si T(n) = 3n + 7, quelles bornes sont valides asymptotiquement ? (Plusieurs réponses correctes.)
+
+- **A.** O(n²)
+- **B.** Θ(1)
+- **C.** O(n)
+- **D.** Θ(n)
+
+---
+
+### CMP-12-013-02 — Big O, Omega et Theta — notations asymptotiques
+
+Que signifie Big O dans l'analyse asymptotique d'un coût non négatif ? (Une seule réponse correcte.)
+
+- **A.** Toujours le meilleur cas
+- **B.** Une borne supérieure à partir d'un seuil
+- **C.** Une durée exacte en secondes
+- **D.** Une borne inférieure uniquement
+
+---
+
+### CMP-12-014-01 — Classes de complexité — constante, logarithmique et linéaire
+
+Combien de divisions entières par deux faut-il pour passer de 64 à 1 ? (Une seule réponse correcte.)
+
+- **A.** 64
+- **B.** 5
+- **C.** 6
+- **D.** 32
+
+---
+
+### CMP-12-014-02 — Classes de complexité — constante, logarithmique et linéaire
+
+Quelle est la complexité temporelle serrée d'un accès direct à une case valide d'un tableau, dans le modèle usuel ? (Une seule réponse correcte.)
+
+- **A.** Θ(1)
+- **B.** Θ(n)
+- **C.** Θ(log n)
+- **D.** Θ(n²)
+
+---
+
+### CMP-12-015-01 — Boucles imbriquées et classes n log n, quadratique, exponentielle
+
+Deux boucles successives exécutent chacune n traitements constants. Quel est le coût serré ? (Une seule réponse correcte.)
+
+- **A.** Θ(n²)
+- **B.** Θ(n)
+- **C.** Θ(log n)
+- **D.** Θ(1)
+
+---
+
+### CMP-12-015-02 — Boucles imbriquées et classes n log n, quadratique, exponentielle
+
+Une boucle externe effectue n tours ; à chaque tour une boucle interne divise n par deux jusqu'à 1. Quelle est la complexité serrée pour n >= 2 ? (Une seule réponse correcte.)
+
+- **A.** Θ(n²)
+- **B.** Θ(n)
+- **C.** Θ(log n)
+- **D.** Θ(n log n)
+
+---
+
+### CMP-12-016-01 — Meilleur cas, pire cas et cas moyen
+
+Dans une recherche linéaire s'arrêtant à la première occurrence, quels coûts serrés sont possibles pour le nombre de comparaisons ? (Plusieurs réponses correctes.)
+
+- **A.** Pire cas Θ(n)
+- **B.** Meilleur cas Θ(n²)
+- **C.** Pire cas Θ(log n)
+- **D.** Meilleur cas Θ(1)
+
+---
+
+### CMP-12-016-02 — Meilleur cas, pire cas et cas moyen
+
+Pour une clé garantie présente à une position uniforme parmi n cases, quelle est la moyenne des comparaisons d'une recherche linéaire ? (Une seule réponse correcte.)
+
+- **A.** 1
+- **B.** log₂ n
+- **C.** (n+1)/2
+- **D.** n
+
+---
+
+### CMP-12-017-01 — Complexité spatiale — mémoire totale et auxiliaire
+
+Un parcours itératif d'un tableau de n entiers utilise uniquement un indice et un compteur. Quel est son espace auxiliaire serré, hors entrée et sortie ? (Une seule réponse correcte.)
+
+- **A.** Θ(log n)
+- **B.** Θ(n²)
+- **C.** Θ(n)
+- **D.** Θ(1)
+
+---
+
+### CMP-12-017-02 — Complexité spatiale — mémoire totale et auxiliaire
+
+Quelles ressources comptent normalement dans l'espace auxiliaire ? (Plusieurs réponses correctes.)
+
+- **A.** Le nombre total de comparaisons en tant que tel
+- **B.** Les cadres d'appels récursifs actifs
+- **C.** Un tableau temporaire créé par l'algorithme
+- **D.** Le tableau d'entrée déjà fourni, si l'on exclut explicitement l'entrée
+
+---
+
+### CMP-18-015-01 — Big O des arbres — recherche, insertion et suppression
+
+Dans un BST de n nœuds en chaîne, quel est le pire coût serré de recherche d'une clé ? (Une seule réponse correcte.)
+
+- **A.** Θ(log n)
+- **B.** Θ(n)
+- **C.** Θ(1)
+- **D.** Θ(n²)
+
+---
+
+### CMP-18-015-02 — Big O des arbres — recherche, insertion et suppression
+
+Dans un arbre binaire non ordonné, même parfaitement équilibré, quel est le pire coût serré d'une recherche de valeur sans index supplémentaire ? (Une seule réponse correcte.)
+
+- **A.** Θ(n)
+- **B.** Θ(1)
+- **C.** Θ(n²)
+- **D.** Θ(log n)
+
+---
+
+### CMP-18-015-03 — Big O des arbres — recherche, insertion et suppression
+
+Pour un BST non vide de hauteur h en arêtes, combien de nœuds au maximum une recherche ordinaire peut-elle visiter ? (Une seule réponse correcte.)
+
+- **A.** 2h+1
+- **B.** 2^h
+- **C.** h
+- **D.** h+1
+
+---
+
+### CMP-18-016-01 — Big O des arbres — parcours, hauteur et mémoire
+
+Quel est le temps serré d'un parcours infixe complet de n nœuds avec une visite de coût constant ? (Une seule réponse correcte.)
+
+- **A.** Θ(n)
+- **B.** Θ(1)
+- **C.** Θ(n²)
+- **D.** Θ(log n)
+
+---
+
+### CMP-18-016-02 — Big O des arbres — parcours, hauteur et mémoire
+
+Quelles affirmations décrivent la mémoire auxiliaire des parcours classiques, hors entrée et sortie ? (Plusieurs réponses correctes.)
+
+- **A.** DFS récursif toujours O(1)
+- **B.** BFS toujours O(log n)
+- **C.** DFS récursif : O(h+1)
+- **D.** BFS avec une vraie file : O(w)
+
+---
+
+### CMP-18-017-01 — Facteur d'équilibre et vérification efficace
+
+Hauteur gauche 0 et hauteur droite 2 : quel est le facteur d'équilibre gauche moins droite ? (Une seule réponse correcte.)
+
+- **A.** 0
+- **B.** 1
+- **C.** 2
+- **D.** -2
+
+---
+
+### CMP-18-017-02 — Facteur d'équilibre et vérification efficace
+
+Quelles conditions caractérisent l'équilibre en hauteur selon le cours ? (Plusieurs réponses correctes.)
+
+- **A.** Toutes les feuilles ont nécessairement la même profondeur
+- **B.** Chaque nœud a un facteur compris entre -1 et 1
+- **C.** Les deux sous-arbres de chaque nœud satisfont aussi le critère
+- **D.** La racine seule satisfait le critère
+
+---
+
+### CMP-14-020-01 — Pensée computationnelle — les quatre piliers
+
+Quels sont les quatre piliers du modèle pédagogique de pensée computationnelle présenté ? (Plusieurs réponses correctes.)
+
+- **A.** Reconnaissance de motifs
+- **B.** Abstraction
+- **C.** Conception d'algorithmes
+- **D.** Compilation obligatoire
+- **E.** Décomposition
+
+---
+
+### CMP-14-020-02 — Pensée computationnelle — les quatre piliers
+
+Faut-il nécessairement écrire du code pour exercer la pensée computationnelle ? (Une seule réponse correcte.)
+
+- **A.** Oui, sinon aucun problème n'est décomposé
+- **B.** Oui, les motifs n'existent que dans le code
+- **C.** Non, un raisonnement ou un pseudocode peut suffire
+- **D.** Oui, un compilateur est obligatoire
+
+---
+
+### CMP-14-021-01 — Décomposition — découper un problème
+
+Séparer un calculateur de notes en saisie, validation, calcul et affichage illustre principalement quel pilier ? (Une seule réponse correcte.)
+
+- **A.** Reconnaissance de motifs
+- **B.** Conception d'algorithmes
+- **C.** Décomposition
+- **D.** Abstraction
+
+---
+
+### CMP-14-021-02 — Décomposition — découper un problème
+
+Quels objectifs sont propres à une décomposition utile ? (Plusieurs réponses correctes.)
+
+- **A.** Supprimer toutes les contraintes d'entrée
+- **B.** Définir des sous-problèmes cohérents
+- **C.** Clarifier les responsabilités et dépendances
+- **D.** Créer une fonction pour chaque ligne sans exception
+
+---
+
+### CMP-14-022-01 — Reconnaissance de motifs — pattern recognition
+
+Observer que chaque note doit être multipliée par son coefficient illustre principalement quel pilier ? (Une seule réponse correcte.)
+
+- **A.** Compilation
+- **B.** Reconnaissance de motifs
+- **C.** Décomposition
+- **D.** Abstraction
+
+---
+
+### CMP-14-022-02 — Reconnaissance de motifs — pattern recognition
+
+Avant de réutiliser une méthode trouvée grâce à un motif, que faut-il vérifier ? (Une seule réponse correcte.)
+
+- **A.** Que ses hypothèses s'appliquent au nouveau cas
+- **B.** Que toutes les valeurs numériques sont identiques
+- **C.** Que l'ancien code est le plus long
+- **D.** Que les cas limites sont ignorés
+
+---
+
+### CMP-14-023-01 — Abstraction — retenir l'essentiel
+
+Pour calculer seulement une moyenne pondérée de notes, quelles données sont nécessaires parmi les suivantes ? (Plusieurs réponses correctes.)
+
+- **A.** Les notes
+- **B.** Les coefficients
+- **C.** La couleur du cahier
+- **D.** Le nom de l'élève
+
+---
+
+### CMP-14-023-02 — Abstraction — retenir l'essentiel
+
+Quel risque présente une abstraction qui omet la contrainte de dénominateur non nul ? (Une seule réponse correcte.)
+
+- **A.** Elle garantit un algorithme correct
+- **B.** Elle transforme automatiquement le calcul en tri
+- **C.** Elle rend les coefficients inutiles
+- **D.** Le modèle peut conduire à une division invalide
+
+---
+
+### CMP-14-024-01 — Conception d'algorithmes — algorithm design
+
+Quel pilier consiste principalement à préciser une suite d'étapes, des conditions et un arrêt ? (Une seule réponse correcte.)
+
+- **A.** Reconnaissance de motifs
+- **B.** Abstraction
+- **C.** Décomposition
+- **D.** Conception d'algorithmes
+
+---
+
+### CMP-14-024-02 — Conception d'algorithmes — algorithm design
+
+Pour une moyenne pondérée avec coefficients non négatifs et entrées déjà validées, quelles étapes sont nécessaires au calcul général ? (Plusieurs réponses correctes.)
+
+- **A.** Vérifier que la somme des coefficients est positive avant division
+- **B.** Trier obligatoirement les notes
+- **C.** Accumuler les produits note × coefficient
+- **D.** Accumuler les coefficients
+
+---

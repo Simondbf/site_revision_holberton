@@ -187,5 +187,19 @@ assert.ok(!html.includes('Les coordonnées légales complètes') &&
 console.log('Contrôle réussi : ' + data.sections.length + ' thèmes, ' + total + ' notions, JavaScript valide.');
 
 assert.equal(data.sections[18].title,"Arbres binaires en C");
-assert.equal(data.sections[18].items.length,15);
-for(let i=0;i<15;i++){const k='18:'+i;assert.ok(extra[k].explanation.split('\n\n').length>=3&&extra[k].sources.length>=2&&aide[k].analogy&&aide[k].explained);}
+assert.equal(data.sections[18].items.length,18);
+for(let i=0;i<18;i++){const k='18:'+i;assert.ok(extra[k].explanation.split('\n\n').length>=3&&extra[k].sources.length>=2&&aide[k].analogy&&aide[k].explained);}
+
+assert.ok(extra['12:13'].sources.length>=2&&aide['12:13'].analogy&&aide['12:13'].explained);
+assert.ok(extra['12:14'].sources.length>=2&&aide['12:14'].analogy&&aide['12:14'].explained);
+assert.ok(extra['12:15'].sources.length>=2&&aide['12:15'].analogy&&aide['12:15'].explained);
+assert.ok(extra['12:16'].sources.length>=2&&aide['12:16'].analogy&&aide['12:16'].explained);
+assert.ok(extra['12:17'].sources.length>=2&&aide['12:17'].analogy&&aide['12:17'].explained);
+assert.ok(extra['18:15'].sources.length>=2&&aide['18:15'].analogy&&aide['18:15'].explained);
+assert.ok(extra['18:16'].sources.length>=2&&aide['18:16'].analogy&&aide['18:16'].explained);
+assert.ok(extra['18:17'].sources.length>=2&&aide['18:17'].analogy&&aide['18:17'].explained);
+assert.ok(extra['14:20'].sources.length>=2&&aide['14:20'].analogy&&aide['14:20'].explained);
+assert.ok(extra['14:21'].sources.length>=2&&aide['14:21'].analogy&&aide['14:21'].explained);
+assert.ok(extra['14:22'].sources.length>=2&&aide['14:22'].analogy&&aide['14:22'].explained);
+assert.ok(extra['14:23'].sources.length>=2&&aide['14:23'].analogy&&aide['14:23'].explained);
+assert.ok(extra['14:24'].sources.length>=2&&aide['14:24'].analogy&&aide['14:24'].explained);

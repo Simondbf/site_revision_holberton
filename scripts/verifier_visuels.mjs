@@ -43,6 +43,19 @@ assert.ok(count>=35,'Seuil minimal indicatif : les illustrations utiles ont-elle
 
 // Contrats de sens : un dessin ne remplace pas la notion par un schéma générique.
 const expected={
+ '12:13':["T(n) = 3n + 7"],
+ '12:14':["16 → 8 → 4 → 2 → 1"],
+ '12:15':["Boucles successives"],
+ '12:16':["Première case"],
+ '12:17':["Entrée"],
+ '18:15':["BST équilibré"],
+ '18:16':["DFS"],
+ '18:17':["Hauteur gauche"],
+ '14:20':["Décomposition"],
+ '14:21':["Saisie"],
+ '14:22':["12 × 2"],
+ '14:23':["Données"],
+ '14:24':["Initialiser"],
  '18:0':["racine","feuille"],
  '18:1':["parent","NULL"],
  '18:2':["profondeur","hauteur"],

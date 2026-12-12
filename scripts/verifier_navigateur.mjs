@@ -366,16 +366,16 @@ try{
  assert.equal(await page.locator('#courseSidebar').isVisible(),false,
   'Le sommaire doit être masqué dans Quiz.');
  assert.equal(await page.evaluate(()=>document.body.dataset.fullpage),'true');
- assert.match(await page.locator('#quiz .quiz-app').innerText(),/97 questions sur argc\/argv, stdarg\.h et les arbres binaires/);
+ assert.match(await page.locator('#quiz .quiz-app').innerText(),/124 questions sur argc\/argv, stdarg\.h, arbres binaires, Big O et pensée computationnelle/);
  assert.doesNotMatch(await page.locator('#quiz .quiz-app').innerText(),/VERSION TEST|relecture pédagogique|ne constituent pas une certification/,
   'La page publique ne doit plus prétendre que les questions restent en relecture.');
  assert.equal(await page.locator('#quizCount').count(),0,'Le choix imposé de 5/10/20 questions doit être absent.');
  const themes=page.locator('input[name="quizTheme"]');
- assert.equal(await themes.count(),3,'Trois thèmes doivent être proposés séparément.');
- assert.equal(await page.locator('input[name="quizTheme"]:checked').count(),3,'Les trois thèmes sont sélectionnés par défaut.');
+ assert.equal(await themes.count(),5,'Cinq thèmes doivent être proposés séparément.');
+ assert.equal(await page.locator('input[name="quizTheme"]:checked').count(),5,'Les cinq thèmes sont sélectionnés par défaut.');
  assert.equal(await page.locator('#quizThemeDropdown').getAttribute('open'),null,
   'La liste déroulante doit être repliée par défaut.');
- assert.match(await page.locator('#quizThemeSummary').innerText(),/Tous les thèmes \(3\)/);
+ assert.match(await page.locator('#quizThemeSummary').innerText(),/Tous les thèmes \(5\)/);
  await page.locator('#quizThemeSummary').click();
  await page.locator('#quizThemeSearch').fill('arbres');
  assert.equal(await page.locator('.quiz-theme-selection label:visible').count(),1);
@@ -388,6 +388,8 @@ try{
  await page.locator('#quizThemeSearch').fill('');
  await themes.nth(1).uncheck();
  await themes.nth(2).uncheck();
+ await themes.nth(3).uncheck();
+ await themes.nth(4).uncheck();
  assert.match(await page.locator('#quizThemeSummary').innerText(),/argc et argv/);
  assert.match(await page.locator('.quiz-question-count').innerText(),/25 questions disponibles/);
  await page.locator('#quizThemeNone').click();
@@ -396,9 +398,9 @@ try{
  assert.ok(await page.locator('#quizThemeError').isVisible(),'Aucun quiz ne doit démarrer sans thème.');
  await page.locator('#quizThemeSummary').click();
  await page.locator('#quizThemeAll').click();
- assert.equal(await page.locator('input[name="quizTheme"]:checked').count(),3,
+ assert.equal(await page.locator('input[name="quizTheme"]:checked').count(),5,
   'Tout sélectionner doit cocher tous les thèmes.');
- assert.match(await page.locator('.quiz-question-count').innerText(),/97 questions disponibles/);
+ assert.match(await page.locator('.quiz-question-count').innerText(),/124 questions disponibles/);
  await page.locator('#quizThemeSummary').click();
  await page.screenshot({path:'apercus/quiz-menu-bureau.png'});
  await page.locator('#quizStart').click();
@@ -408,7 +410,7 @@ try{
  assert.ok(desktopNavQuestion&&desktopQuestionTitle&&desktopQuestionTitle.y>=desktopNavQuestion.y+desktopNavQuestion.height-2,
   'Le titre de la question empiète sur la navigation sur ordinateur.');
  await page.screenshot({path:'apercus/quiz-question-bureau.png'});
- assert.deepEqual(await page.evaluate(()=>JSON.parse(localStorage.getItem('holberton-quiz-guest-v1')).current.family),['argc','stdarg','arbres'],
+ assert.deepEqual(await page.evaluate(()=>JSON.parse(localStorage.getItem('holberton-quiz-guest-v1')).current.family),['argc','stdarg','arbres','complexite','pensee'],
   'La sélection de plusieurs thèmes doit être enregistrée.');
  assert.equal(await page.locator('#quiz .quiz-choice').count()>=4,true);
  assert.ok(await page.locator('#quizDontKnow').isVisible(),'Je ne sais pas doit être disponible pour chaque question.');

@@ -37,6 +37,10 @@ try{
   };
   const asProgram=snippet=>'#include <stdio.h>\nint main(void)\n{\n'+snippet+'\nreturn 0;\n}\n';
   const testsC=[
+    {name:"Classes de complexité — constante, logarithmique et linéaire",source:extra['12:14'].example+'\n',output:"4\n",secure:true},
+    {name:"Boucles imbriquées et classes n log n, quadratique, exponentielle",source:extra['12:15'].example+'\n',output:"6\n",secure:true},
+    {name:"Meilleur cas, pire cas et cas moyen",source:extra['12:16'].example+'\n',output:"4\n",secure:true},
+    {name:"Complexité spatiale — mémoire totale et auxiliaire",source:extra['12:17'].example+'\n',output:"20\n",secure:true},
     {name:"Arbre, racine, parent, enfant et feuille",source:extra['18:0'].example+'\n',output:"8 3 10\n",secure:true},
     {name:"Représenter un nœud en C — left, right et parent",source:extra['18:1'].example+'\n',output:"8 1\n",secure:true},
     {name:"Profondeur, hauteur, niveau et degré",source:extra['18:2'].example+'\n',output:"2 1 0\n",secure:true},

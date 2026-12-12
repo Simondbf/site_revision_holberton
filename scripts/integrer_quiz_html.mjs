@@ -72,7 +72,7 @@ if(process.argv.includes('--check')){
  console.log('Le quiz autonome intégré dans index.html correspond exactement aux sources.');
 }else if(process.argv.includes('--write')){
  writeFileSync(htmlPath,output);
- console.log('Quiz intégré dans index.html : 25 argc/argv + 30 stdarg.h + 42 arbres, JS et CSS autonomes.');
+ console.log('Quiz intégré dans index.html : 25 argc/argv + 30 stdarg.h + 69 arbres, complexité et pensée computationnelle, JS et CSS autonomes.');
 }else{
  throw Error('Usage : node scripts/integrer_quiz_html.mjs --write|--check');
 }
