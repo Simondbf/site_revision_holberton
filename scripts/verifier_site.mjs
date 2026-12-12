@@ -100,7 +100,7 @@ assert.ok(extra['16:20']?.example?.includes('#ifndef POINT_H') && extra['16:20']
  'Include guards absents');
 assert.ok(html.includes('case 19:') && html.includes('case 20:'),
  'Schémas point/flèche et include guards manquants');
-assert.ok(html.includes("['Programmation en C',[5,8,9,10,11,14,16,17]]"),
+assert.ok(html.includes("['Programmation en C',[5,8,9,10,11,14,16,17,18]]"),
  'Le nouveau thème doit apparaître dans la navigation C.');
 for(const [si,ii,term] of [
   [8,26,'fgets()'],[8,27,'strtol()'],[8,28,'Chaîne de format'],[8,29,'EOF'],
@@ -185,3 +185,21 @@ assert.ok(!html.includes('Les coordonnées légales complètes') &&
  'Des avertissements inutiles sont réapparus sur la page À propos.');
 
 console.log('Contrôle réussi : ' + data.sections.length + ' thèmes, ' + total + ' notions, JavaScript valide.');
+
+assert.equal(data.sections[18].title,"Arbres binaires en C");
+assert.equal(data.sections[18].items.length,18);
+for(let i=0;i<18;i++){const k='18:'+i;assert.ok(extra[k].explanation.split('\n\n').length>=3&&extra[k].sources.length>=2&&aide[k].analogy&&aide[k].explained);}
+
+assert.ok(extra['12:13'].sources.length>=2&&aide['12:13'].analogy&&aide['12:13'].explained);
+assert.ok(extra['12:14'].sources.length>=2&&aide['12:14'].analogy&&aide['12:14'].explained);
+assert.ok(extra['12:15'].sources.length>=2&&aide['12:15'].analogy&&aide['12:15'].explained);
+assert.ok(extra['12:16'].sources.length>=2&&aide['12:16'].analogy&&aide['12:16'].explained);
+assert.ok(extra['12:17'].sources.length>=2&&aide['12:17'].analogy&&aide['12:17'].explained);
+assert.ok(extra['18:15'].sources.length>=2&&aide['18:15'].analogy&&aide['18:15'].explained);
+assert.ok(extra['18:16'].sources.length>=2&&aide['18:16'].analogy&&aide['18:16'].explained);
+assert.ok(extra['18:17'].sources.length>=2&&aide['18:17'].analogy&&aide['18:17'].explained);
+assert.ok(extra['14:20'].sources.length>=2&&aide['14:20'].analogy&&aide['14:20'].explained);
+assert.ok(extra['14:21'].sources.length>=2&&aide['14:21'].analogy&&aide['14:21'].explained);
+assert.ok(extra['14:22'].sources.length>=2&&aide['14:22'].analogy&&aide['14:22'].explained);
+assert.ok(extra['14:23'].sources.length>=2&&aide['14:23'].analogy&&aide['14:23'].explained);
+assert.ok(extra['14:24'].sources.length>=2&&aide['14:24'].analogy&&aide['14:24'].explained);

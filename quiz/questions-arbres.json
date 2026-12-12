@@ -1,0 +1,2795 @@
+{
+  "schema_version": 1,
+  "questions": [
+    {
+      "id": "ARB-18-000-01",
+      "notion_id": "N18_000",
+      "legacy_notion_key": "18:0",
+      "theme": "Arbres binaires en C",
+      "notion": "Arbre, racine, parent, enfant et feuille",
+      "question_type": "fondement",
+      "difficulty_internal": 1,
+      "answer_mode": "single",
+      "prompt": "Quel nœud n'a pas de parent dans un arbre non vide ? (Une seule réponse correcte.)",
+      "options": [
+        {
+          "id": "A",
+          "text": "Toute feuille"
+        },
+        {
+          "id": "B",
+          "text": "Tout nœud interne"
+        },
+        {
+          "id": "C",
+          "text": "Le nœud le plus profond"
+        },
+        {
+          "id": "D",
+          "text": "La racine"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation": "La racine n’a aucun parent.",
+      "source_urls": [
+        "https://revision-hbtn.soleiljaune.be/#cours/arbres-binaires-en-c/1-arbre-racine-parent-enfant-et-feuille",
+        "https://en.wikipedia.org/wiki/Binary_tree",
+        "https://www.tutorialspoint.com/data_structures_algorithms/tree_data_structure.htm"
+      ],
+      "review_status": "a_verifier",
+      "review_flags": []
+    },
+    {
+      "id": "ARB-18-000-02",
+      "notion_id": "N18_000",
+      "legacy_notion_key": "18:0",
+      "theme": "Arbres binaires en C",
+      "notion": "Arbre, racine, parent, enfant et feuille",
+      "question_type": "fondement",
+      "difficulty_internal": 1,
+      "answer_mode": "multiple",
+      "prompt": "Quels nombres d'enfants sont autorisés pour un nœud d'un arbre binaire ? (Plusieurs réponses correctes.)",
+      "options": [
+        {
+          "id": "A",
+          "text": "Deux"
+        },
+        {
+          "id": "B",
+          "text": "Trois"
+        },
+        {
+          "id": "C",
+          "text": "Zéro"
+        },
+        {
+          "id": "D",
+          "text": "Un"
+        }
+      ],
+      "correct_option_ids": [
+        "A",
+        "C",
+        "D"
+      ],
+      "explanation": "Les liens gauche et droit peuvent être occupés. Une feuille possède zéro enfant. Un seul enfant est permis.",
+      "source_urls": [
+        "https://revision-hbtn.soleiljaune.be/#cours/arbres-binaires-en-c/1-arbre-racine-parent-enfant-et-feuille",
+        "https://en.wikipedia.org/wiki/Binary_tree",
+        "https://www.tutorialspoint.com/data_structures_algorithms/tree_data_structure.htm"
+      ],
+      "review_status": "a_verifier",
+      "review_flags": []
+    },
+    {
+      "id": "ARB-18-001-01",
+      "notion_id": "N18_001",
+      "legacy_notion_key": "18:1",
+      "theme": "Arbres binaires en C",
+      "notion": "Représenter un nœud en C — left, right et parent",
+      "question_type": "fondement",
+      "difficulty_internal": 1,
+      "answer_mode": "single",
+      "prompt": "Que signifie root == NULL dans une représentation classique ? (Une seule réponse correcte.)",
+      "options": [
+        {
+          "id": "A",
+          "text": "L'arbre possède une feuille"
+        },
+        {
+          "id": "B",
+          "text": "La racine a deux enfants"
+        },
+        {
+          "id": "C",
+          "text": "L'arbre est vide"
+        },
+        {
+          "id": "D",
+          "text": "La racine contient 0"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation": "Aucune racine n'est accessible.",
+      "source_urls": [
+        "https://revision-hbtn.soleiljaune.be/#cours/arbres-binaires-en-c/2-representer-un-n-ud-en-c-left-right-et-parent",
+        "https://en.wikipedia.org/wiki/Binary_tree",
+        "https://www.tutorialspoint.com/data_structures_algorithms/tree_data_structure.htm"
+      ],
+      "review_status": "a_verifier",
+      "review_flags": []
+    },
+    {
+      "id": "ARB-18-001-02",
+      "notion_id": "N18_001",
+      "legacy_notion_key": "18:1",
+      "theme": "Arbres binaires en C",
+      "notion": "Représenter un nœud en C — left, right et parent",
+      "question_type": "fondement",
+      "difficulty_internal": 1,
+      "answer_mode": "multiple",
+      "prompt": "Après malloc(sizeof *p) réussi pour un nœud, quelles actions sont nécessaires avant de lire les champs ? (Plusieurs réponses correctes.)",
+      "options": [
+        {
+          "id": "A",
+          "text": "Allouer un nœud pour chaque pointeur NULL"
+        },
+        {
+          "id": "B",
+          "text": "Initialiser la valeur"
+        },
+        {
+          "id": "C",
+          "text": "Initialiser les liens enfants"
+        },
+        {
+          "id": "D",
+          "text": "Appeler free(p) avant de le rattacher"
+        }
+      ],
+      "correct_option_ids": [
+        "B",
+        "C"
+      ],
+      "explanation": "malloc ne fixe pas la valeur. Les liens ne sont pas initialisés par malloc.",
+      "source_urls": [
+        "https://revision-hbtn.soleiljaune.be/#cours/arbres-binaires-en-c/2-representer-un-n-ud-en-c-left-right-et-parent",
+        "https://en.wikipedia.org/wiki/Binary_tree",
+        "https://www.tutorialspoint.com/data_structures_algorithms/tree_data_structure.htm"
+      ],
+      "review_status": "a_verifier",
+      "review_flags": []
+    },
+    {
+      "id": "ARB-18-002-01",
+      "notion_id": "N18_002",
+      "legacy_notion_key": "18:2",
+      "theme": "Arbres binaires en C",
+      "notion": "Profondeur, hauteur, niveau et degré",
+      "question_type": "fondement",
+      "difficulty_internal": 1,
+      "answer_mode": "single",
+      "prompt": "Avec la hauteur comptée en arêtes, quelle est la hauteur d'une feuille ? (Une seule réponse correcte.)",
+      "options": [
+        {
+          "id": "A",
+          "text": "Sa profondeur"
+        },
+        {
+          "id": "B",
+          "text": "0"
+        },
+        {
+          "id": "C",
+          "text": "1"
+        },
+        {
+          "id": "D",
+          "text": "-1"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation": "Le chemin descendant ne contient aucune arête.",
+      "source_urls": [
+        "https://revision-hbtn.soleiljaune.be/#cours/arbres-binaires-en-c/3-profondeur-hauteur-niveau-et-degre",
+        "https://en.wikipedia.org/wiki/Binary_tree",
+        "https://www.tutorialspoint.com/data_structures_algorithms/tree_data_structure.htm"
+      ],
+      "review_status": "a_verifier",
+      "review_flags": []
+    },
+    {
+      "id": "ARB-18-002-02",
+      "notion_id": "N18_002",
+      "legacy_notion_key": "18:2",
+      "theme": "Arbres binaires en C",
+      "notion": "Profondeur, hauteur, niveau et degré",
+      "question_type": "fondement",
+      "difficulty_internal": 1,
+      "answer_mode": "single",
+      "prompt": "Une racine 8 a un enfant 3, qui a un enfant 1. Avec la profondeur en arêtes, quelle est celle de 1 ? (Une seule réponse correcte.)",
+      "options": [
+        {
+          "id": "A",
+          "text": "1"
+        },
+        {
+          "id": "B",
+          "text": "2"
+        },
+        {
+          "id": "C",
+          "text": "3"
+        },
+        {
+          "id": "D",
+          "text": "0"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation": "Les arêtes sont 8→3 puis 3→1.",
+      "source_urls": [
+        "https://revision-hbtn.soleiljaune.be/#cours/arbres-binaires-en-c/3-profondeur-hauteur-niveau-et-degre",
+        "https://en.wikipedia.org/wiki/Binary_tree",
+        "https://www.tutorialspoint.com/data_structures_algorithms/tree_data_structure.htm"
+      ],
+      "review_status": "a_verifier",
+      "review_flags": []
+    },
+    {
+      "id": "ARB-18-003-01",
+      "notion_id": "N18_003",
+      "legacy_notion_key": "18:3",
+      "theme": "Arbres binaires en C",
+      "notion": "Taille, feuilles, nœuds internes et arêtes",
+      "question_type": "fondement",
+      "difficulty_internal": 1,
+      "answer_mode": "single",
+      "prompt": "Un arbre binaire non vide possède 12 nœuds. Combien d'arêtes possède-t-il ? (Une seule réponse correcte.)",
+      "options": [
+        {
+          "id": "A",
+          "text": "12"
+        },
+        {
+          "id": "B",
+          "text": "13"
+        },
+        {
+          "id": "C",
+          "text": "11"
+        },
+        {
+          "id": "D",
+          "text": "24"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation": "Chaque nœud sauf la racine possède un parent, donc 12−1.",
+      "source_urls": [
+        "https://revision-hbtn.soleiljaune.be/#cours/arbres-binaires-en-c/4-taille-feuilles-n-uds-internes-et-aretes",
+        "https://en.wikipedia.org/wiki/Binary_tree",
+        "https://www.tutorialspoint.com/data_structures_algorithms/tree_data_structure.htm"
+      ],
+      "review_status": "a_verifier",
+      "review_flags": []
+    },
+    {
+      "id": "ARB-18-003-02",
+      "notion_id": "N18_003",
+      "legacy_notion_key": "18:3",
+      "theme": "Arbres binaires en C",
+      "notion": "Taille, feuilles, nœuds internes et arêtes",
+      "question_type": "fondement",
+      "difficulty_internal": 1,
+      "answer_mode": "single",
+      "prompt": "Quelle expression compte les nœuds d'un arbre non vide à partir des tailles g et d de ses deux sous-arbres ? (Une seule réponse correcte.)",
+      "options": [
+        {
+          "id": "A",
+          "text": "1 + g + d"
+        },
+        {
+          "id": "B",
+          "text": "1 + max(g,d)"
+        },
+        {
+          "id": "C",
+          "text": "g * d"
+        },
+        {
+          "id": "D",
+          "text": "g + d"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation": "Le nœud courant s'ajoute aux deux sous-arbres disjoints.",
+      "source_urls": [
+        "https://revision-hbtn.soleiljaune.be/#cours/arbres-binaires-en-c/4-taille-feuilles-n-uds-internes-et-aretes",
+        "https://en.wikipedia.org/wiki/Binary_tree",
+        "https://www.tutorialspoint.com/data_structures_algorithms/tree_data_structure.htm"
+      ],
+      "review_status": "a_verifier",
+      "review_flags": []
+    },
+    {
+      "id": "ARB-18-004-01",
+      "notion_id": "N18_004",
+      "legacy_notion_key": "18:4",
+      "theme": "Arbres binaires en C",
+      "notion": "Arbre strict (full), complet (complete) et parfait (perfect)",
+      "question_type": "fondement",
+      "difficulty_internal": 1,
+      "answer_mode": "single",
+      "prompt": "Quel critère définit un arbre binaire strict (full) ? (Une seule réponse correcte.)",
+      "options": [
+        {
+          "id": "A",
+          "text": "Toutes les feuilles ont même profondeur"
+        },
+        {
+          "id": "B",
+          "text": "Toutes les clés sont triées"
+        },
+        {
+          "id": "C",
+          "text": "Chaque nœud interne a un seul enfant"
+        },
+        {
+          "id": "D",
+          "text": "Tous les nœuds ont zéro ou deux enfants"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation": "Aucun nœud n'a exactement un enfant.",
+      "source_urls": [
+        "https://revision-hbtn.soleiljaune.be/#cours/arbres-binaires-en-c/5-arbre-strict-full-complet-complete-et-parfait-perfect",
+        "https://en.wikipedia.org/wiki/Binary_tree",
+        "https://www.tutorialspoint.com/data_structures_algorithms/tree_data_structure.htm"
+      ],
+      "review_status": "a_verifier",
+      "review_flags": []
+    },
+    {
+      "id": "ARB-18-004-02",
+      "notion_id": "N18_004",
+      "legacy_notion_key": "18:4",
+      "theme": "Arbres binaires en C",
+      "notion": "Arbre strict (full), complet (complete) et parfait (perfect)",
+      "question_type": "fondement",
+      "difficulty_internal": 1,
+      "answer_mode": "multiple",
+      "prompt": "Quelles propriétés possède nécessairement un arbre binaire parfait non vide, selon les définitions du cours ? (Plusieurs réponses correctes.)",
+      "options": [
+        {
+          "id": "A",
+          "text": "Ses feuilles sont à la même profondeur"
+        },
+        {
+          "id": "B",
+          "text": "Ses valeurs sont forcément ordonnées comme un BST"
+        },
+        {
+          "id": "C",
+          "text": "Il est strict"
+        },
+        {
+          "id": "D",
+          "text": "Il est complet"
+        }
+      ],
+      "correct_option_ids": [
+        "A",
+        "C",
+        "D"
+      ],
+      "explanation": "C'est une propriété de la perfection. Chaque nœud interne a deux enfants. Chaque niveau est entièrement rempli.",
+      "source_urls": [
+        "https://revision-hbtn.soleiljaune.be/#cours/arbres-binaires-en-c/5-arbre-strict-full-complet-complete-et-parfait-perfect",
+        "https://en.wikipedia.org/wiki/Binary_tree",
+        "https://www.tutorialspoint.com/data_structures_algorithms/tree_data_structure.htm"
+      ],
+      "review_status": "a_verifier",
+      "review_flags": []
+    },
+    {
+      "id": "ARB-18-005-01",
+      "notion_id": "N18_005",
+      "legacy_notion_key": "18:5",
+      "theme": "Arbres binaires en C",
+      "notion": "Arbre équilibré, dégénéré et complexité",
+      "question_type": "fondement",
+      "difficulty_internal": 1,
+      "answer_mode": "single",
+      "prompt": "Quelle est la complexité temporelle asymptotique serrée (Theta) du pire cas de recherche dans un BST de n nœuds, non nécessairement équilibré ? (Une seule réponse correcte.)",
+      "options": [
+        {
+          "id": "A",
+          "text": "Θ(n)"
+        },
+        {
+          "id": "B",
+          "text": "Θ(n²)"
+        },
+        {
+          "id": "C",
+          "text": "Θ(1)"
+        },
+        {
+          "id": "D",
+          "text": "Θ(log n)"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation": "Une chaîne de n nœuds peut imposer n comparaisons.",
+      "source_urls": [
+        "https://revision-hbtn.soleiljaune.be/#cours/arbres-binaires-en-c/6-arbre-equilibre-degenere-et-complexite",
+        "https://en.wikipedia.org/wiki/Binary_tree",
+        "https://www.tutorialspoint.com/data_structures_algorithms/tree_data_structure.htm"
+      ],
+      "review_status": "a_verifier",
+      "review_flags": []
+    },
+    {
+      "id": "ARB-18-005-02",
+      "notion_id": "N18_005",
+      "legacy_notion_key": "18:5",
+      "theme": "Arbres binaires en C",
+      "notion": "Arbre équilibré, dégénéré et complexité",
+      "question_type": "fondement",
+      "difficulty_internal": 1,
+      "answer_mode": "multiple",
+      "prompt": "Quelles affirmations concernent un parcours complet de tous les nœuds ? (Plusieurs réponses correctes.)",
+      "options": [
+        {
+          "id": "A",
+          "text": "Il ne visite que les feuilles"
+        },
+        {
+          "id": "B",
+          "text": "Il prend O(n) temps"
+        },
+        {
+          "id": "C",
+          "text": "La pile récursive peut atteindre O(n) dans une chaîne"
+        },
+        {
+          "id": "D",
+          "text": "Il prend toujours O(log n) temps"
+        }
+      ],
+      "correct_option_ids": [
+        "B",
+        "C"
+      ],
+      "explanation": "Chaque nœud est visité une fois. La hauteur peut être n−1.",
+      "source_urls": [
+        "https://revision-hbtn.soleiljaune.be/#cours/arbres-binaires-en-c/6-arbre-equilibre-degenere-et-complexite",
+        "https://en.wikipedia.org/wiki/Binary_tree",
+        "https://www.tutorialspoint.com/data_structures_algorithms/tree_data_structure.htm"
+      ],
+      "review_status": "a_verifier",
+      "review_flags": []
+    },
+    {
+      "id": "ARB-18-006-01",
+      "notion_id": "N18_006",
+      "legacy_notion_key": "18:6",
+      "theme": "Arbres binaires en C",
+      "notion": "Parcours préfixe — preorder (N G D)",
+      "question_type": "fondement",
+      "difficulty_internal": 1,
+      "answer_mode": "single",
+      "prompt": "Quel ordre local définit le parcours préfixe ? (Une seule réponse correcte.)",
+      "options": [
+        {
+          "id": "A",
+          "text": "Droite, gauche, nœud"
+        },
+        {
+          "id": "B",
+          "text": "Gauche, nœud, droite"
+        },
+        {
+          "id": "C",
+          "text": "Nœud, gauche, droite"
+        },
+        {
+          "id": "D",
+          "text": "Gauche, droite, nœud"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation": "Le traitement du nœud précède les appels.",
+      "source_urls": [
+        "https://revision-hbtn.soleiljaune.be/#cours/arbres-binaires-en-c/7-parcours-prefixe-preorder-n-g-d",
+        "https://www.tutorialspoint.com/data_structures_algorithms/tree_traversal.htm",
+        "https://web.stanford.edu/class/archive/cs/cs106b/cs106b.1258/lectures/21-trees/"
+      ],
+      "review_status": "a_verifier",
+      "review_flags": []
+    },
+    {
+      "id": "ARB-18-006-02",
+      "notion_id": "N18_006",
+      "legacy_notion_key": "18:6",
+      "theme": "Arbres binaires en C",
+      "notion": "Parcours préfixe — preorder (N G D)",
+      "question_type": "fondement",
+      "difficulty_internal": 1,
+      "answer_mode": "single",
+      "prompt": "Dans une fonction récursive préfixe, où placer l'affichage du nœud courant après le test NULL ? (Une seule réponse correcte.)",
+      "options": [
+        {
+          "id": "A",
+          "text": "Après les deux appels"
+        },
+        {
+          "id": "B",
+          "text": "Entre les deux appels"
+        },
+        {
+          "id": "C",
+          "text": "Avant les deux appels"
+        },
+        {
+          "id": "D",
+          "text": "Avant le test NULL"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation": "La racine doit être visitée avant ses descendants.",
+      "source_urls": [
+        "https://revision-hbtn.soleiljaune.be/#cours/arbres-binaires-en-c/7-parcours-prefixe-preorder-n-g-d",
+        "https://www.tutorialspoint.com/data_structures_algorithms/tree_traversal.htm",
+        "https://web.stanford.edu/class/archive/cs/cs106b/cs106b.1258/lectures/21-trees/"
+      ],
+      "review_status": "a_verifier",
+      "review_flags": []
+    },
+    {
+      "id": "ARB-18-007-01",
+      "notion_id": "N18_007",
+      "legacy_notion_key": "18:7",
+      "theme": "Arbres binaires en C",
+      "notion": "Parcours infixe — inorder (G N D)",
+      "question_type": "fondement",
+      "difficulty_internal": 1,
+      "answer_mode": "single",
+      "prompt": "Dans quel cas l'infixe donne-t-il nécessairement des clés strictement croissantes ? (Une seule réponse correcte.)",
+      "options": [
+        {
+          "id": "A",
+          "text": "Arbre binaire quelconque"
+        },
+        {
+          "id": "B",
+          "text": "BST valide sans doublons"
+        },
+        {
+          "id": "C",
+          "text": "Arbre complet quelconque"
+        },
+        {
+          "id": "D",
+          "text": "Arbre strict quelconque"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation": "Toutes les clés gauches sont plus petites et les droites plus grandes.",
+      "source_urls": [
+        "https://revision-hbtn.soleiljaune.be/#cours/arbres-binaires-en-c/8-parcours-infixe-inorder-g-n-d",
+        "https://www.tutorialspoint.com/data_structures_algorithms/tree_traversal.htm",
+        "https://web.stanford.edu/class/archive/cs/cs106b/cs106b.1258/lectures/21-trees/"
+      ],
+      "review_status": "a_verifier",
+      "review_flags": []
+    },
+    {
+      "id": "ARB-18-007-02",
+      "notion_id": "N18_007",
+      "legacy_notion_key": "18:7",
+      "theme": "Arbres binaires en C",
+      "notion": "Parcours infixe — inorder (G N D)",
+      "question_type": "fondement",
+      "difficulty_internal": 1,
+      "answer_mode": "single",
+      "prompt": "Quel ordre local caractérise l'infixe ? (Une seule réponse correcte.)",
+      "options": [
+        {
+          "id": "A",
+          "text": "Gauche, droite, nœud"
+        },
+        {
+          "id": "B",
+          "text": "Gauche, nœud, droite"
+        },
+        {
+          "id": "C",
+          "text": "Nœud, droite, gauche"
+        },
+        {
+          "id": "D",
+          "text": "Nœud, gauche, droite"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation": "On visite le nœud entre les deux sous-arbres.",
+      "source_urls": [
+        "https://revision-hbtn.soleiljaune.be/#cours/arbres-binaires-en-c/8-parcours-infixe-inorder-g-n-d",
+        "https://www.tutorialspoint.com/data_structures_algorithms/tree_traversal.htm",
+        "https://web.stanford.edu/class/archive/cs/cs106b/cs106b.1258/lectures/21-trees/"
+      ],
+      "review_status": "a_verifier",
+      "review_flags": []
+    },
+    {
+      "id": "ARB-18-008-01",
+      "notion_id": "N18_008",
+      "legacy_notion_key": "18:8",
+      "theme": "Arbres binaires en C",
+      "notion": "Parcours postfixe — postorder (G D N)",
+      "question_type": "fondement",
+      "difficulty_internal": 1,
+      "answer_mode": "single",
+      "prompt": "Quel nœud est visité en dernier par un parcours postfixe d'un arbre non vide ? (Une seule réponse correcte.)",
+      "options": [
+        {
+          "id": "A",
+          "text": "La racine"
+        },
+        {
+          "id": "B",
+          "text": "Le minimum"
+        },
+        {
+          "id": "C",
+          "text": "La feuille la plus profonde"
+        },
+        {
+          "id": "D",
+          "text": "La feuille gauche"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation": "Le traitement de la racine suit celui de ses deux sous-arbres.",
+      "source_urls": [
+        "https://revision-hbtn.soleiljaune.be/#cours/arbres-binaires-en-c/9-parcours-postfixe-postorder-g-d-n",
+        "https://www.tutorialspoint.com/data_structures_algorithms/tree_traversal.htm",
+        "https://web.stanford.edu/class/archive/cs/cs106b/cs106b.1258/lectures/21-trees/"
+      ],
+      "review_status": "a_verifier",
+      "review_flags": []
+    },
+    {
+      "id": "ARB-18-008-02",
+      "notion_id": "N18_008",
+      "legacy_notion_key": "18:8",
+      "theme": "Arbres binaires en C",
+      "notion": "Parcours postfixe — postorder (G D N)",
+      "question_type": "fondement",
+      "difficulty_internal": 1,
+      "answer_mode": "single",
+      "prompt": "Pourquoi le postfixe convient-il pour détruire un arbre alloué dynamiquement ? (Une seule réponse correcte.)",
+      "options": [
+        {
+          "id": "A",
+          "text": "Il évite tout appel à free"
+        },
+        {
+          "id": "B",
+          "text": "Il rend automatiquement NULL tous les alias"
+        },
+        {
+          "id": "C",
+          "text": "Les enfants sont libérés avant leur parent"
+        },
+        {
+          "id": "D",
+          "text": "Il trie les adresses avant free"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation": "Les liens du parent restent accessibles durant les appels descendants.",
+      "source_urls": [
+        "https://revision-hbtn.soleiljaune.be/#cours/arbres-binaires-en-c/9-parcours-postfixe-postorder-g-d-n",
+        "https://www.tutorialspoint.com/data_structures_algorithms/tree_traversal.htm",
+        "https://web.stanford.edu/class/archive/cs/cs106b/cs106b.1258/lectures/21-trees/"
+      ],
+      "review_status": "a_verifier",
+      "review_flags": []
+    },
+    {
+      "id": "ARB-18-009-01",
+      "notion_id": "N18_009",
+      "legacy_notion_key": "18:9",
+      "theme": "Arbres binaires en C",
+      "notion": "Parcours en largeur — level order et file FIFO",
+      "question_type": "fondement",
+      "difficulty_internal": 1,
+      "answer_mode": "single",
+      "prompt": "Quelle structure auxiliaire correspond au parcours en largeur classique ? (Une seule réponse correcte.)",
+      "options": [
+        {
+          "id": "A",
+          "text": "Un compteur seul"
+        },
+        {
+          "id": "B",
+          "text": "Un pointeur vers le dernier nœud seulement"
+        },
+        {
+          "id": "C",
+          "text": "Une pile LIFO"
+        },
+        {
+          "id": "D",
+          "text": "Une file FIFO"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation": "Elle traite d'abord les nœuds arrivés au niveau courant.",
+      "source_urls": [
+        "https://revision-hbtn.soleiljaune.be/#cours/arbres-binaires-en-c/10-parcours-en-largeur-level-order-et-file-fifo",
+        "https://www.tutorialspoint.com/data_structures_algorithms/tree_traversal.htm",
+        "https://web.stanford.edu/class/archive/cs/cs106b/cs106b.1258/lectures/21-trees/"
+      ],
+      "review_status": "a_verifier",
+      "review_flags": []
+    },
+    {
+      "id": "ARB-18-009-02",
+      "notion_id": "N18_009",
+      "legacy_notion_key": "18:9",
+      "theme": "Arbres binaires en C",
+      "notion": "Parcours en largeur — level order et file FIFO",
+      "question_type": "fondement",
+      "difficulty_internal": 1,
+      "answer_mode": "multiple",
+      "prompt": "Dans le BFS, après avoir retiré un nœud de la file, quelles opérations sont appropriées ? (Plusieurs réponses correctes.)",
+      "options": [
+        {
+          "id": "A",
+          "text": "Remettre le parent en tête à chaque visite"
+        },
+        {
+          "id": "B",
+          "text": "Visiter le nœud retiré"
+        },
+        {
+          "id": "C",
+          "text": "Ajouter son enfant gauche présent à la fin"
+        },
+        {
+          "id": "D",
+          "text": "Ajouter son enfant droit présent à la fin"
+        }
+      ],
+      "correct_option_ids": [
+        "B",
+        "C",
+        "D"
+      ],
+      "explanation": "Le nœud doit être traité. L'enfant est en attente du niveau suivant. Il suit le gauche dans la file.",
+      "source_urls": [
+        "https://revision-hbtn.soleiljaune.be/#cours/arbres-binaires-en-c/10-parcours-en-largeur-level-order-et-file-fifo",
+        "https://www.tutorialspoint.com/data_structures_algorithms/tree_traversal.htm",
+        "https://web.stanford.edu/class/archive/cs/cs106b/cs106b.1258/lectures/21-trees/"
+      ],
+      "review_status": "a_verifier",
+      "review_flags": []
+    },
+    {
+      "id": "ARB-18-010-01",
+      "notion_id": "N18_010",
+      "legacy_notion_key": "18:10",
+      "theme": "Arbres binaires en C",
+      "notion": "Arbre binaire de recherche — BST et invariant global",
+      "question_type": "fondement",
+      "difficulty_internal": 1,
+      "answer_mode": "single",
+      "prompt": "Un BST sans doublons a racine 8, enfant gauche 3 et enfant droit de 3 égal à 9. Est-il valide ? (Une seule réponse correcte.)",
+      "options": [
+        {
+          "id": "A",
+          "text": "Non, car 3 ne peut pas avoir un seul enfant"
+        },
+        {
+          "id": "B",
+          "text": "Oui, car 9 > 3"
+        },
+        {
+          "id": "C",
+          "text": "Oui, car chaque nœud a au plus deux enfants"
+        },
+        {
+          "id": "D",
+          "text": "Non, 9 est dans le sous-arbre gauche de 8"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation": "Toute clé de cette branche doit être inférieure à 8.",
+      "source_urls": [
+        "https://revision-hbtn.soleiljaune.be/#cours/arbres-binaires-en-c/11-arbre-binaire-de-recherche-bst-et-invariant-global",
+        "https://en.wikipedia.org/wiki/Binary_search_tree",
+        "https://web.stanford.edu/class/archive/cs/cs106b/cs106b.1258/lectures/21-trees/"
+      ],
+      "review_status": "a_verifier",
+      "review_flags": []
+    },
+    {
+      "id": "ARB-18-010-02",
+      "notion_id": "N18_010",
+      "legacy_notion_key": "18:10",
+      "theme": "Arbres binaires en C",
+      "notion": "Arbre binaire de recherche — BST et invariant global",
+      "question_type": "fondement",
+      "difficulty_internal": 1,
+      "answer_mode": "multiple",
+      "prompt": "Quelles conditions caractérisent l'invariant d'un BST sans doublons ? (Plusieurs réponses correctes.)",
+      "options": [
+        {
+          "id": "A",
+          "text": "Toutes les clés du sous-arbre gauche sont plus petites"
+        },
+        {
+          "id": "B",
+          "text": "Toutes les clés du sous-arbre droit sont plus grandes"
+        },
+        {
+          "id": "C",
+          "text": "Chaque sous-arbre respecte aussi la règle BST"
+        },
+        {
+          "id": "D",
+          "text": "Les feuilles ont toutes la même profondeur"
+        }
+      ],
+      "correct_option_ids": [
+        "A",
+        "B",
+        "C"
+      ],
+      "explanation": "L'invariant porte sur tous les descendants gauches. L'invariant porte sur tous les descendants droits. L'ordre doit être valable à chaque nœud.",
+      "source_urls": [
+        "https://revision-hbtn.soleiljaune.be/#cours/arbres-binaires-en-c/11-arbre-binaire-de-recherche-bst-et-invariant-global",
+        "https://en.wikipedia.org/wiki/Binary_search_tree",
+        "https://web.stanford.edu/class/archive/cs/cs106b/cs106b.1258/lectures/21-trees/"
+      ],
+      "review_status": "a_verifier",
+      "review_flags": []
+    },
+    {
+      "id": "ARB-18-011-01",
+      "notion_id": "N18_011",
+      "legacy_notion_key": "18:11",
+      "theme": "Arbres binaires en C",
+      "notion": "Recherche, minimum et maximum dans un BST",
+      "question_type": "fondement",
+      "difficulty_internal": 1,
+      "answer_mode": "single",
+      "prompt": "Dans un BST, si la clé recherchée est inférieure à la clé du nœud courant, où poursuivre ? (Une seule réponse correcte.)",
+      "options": [
+        {
+          "id": "A",
+          "text": "À droite"
+        },
+        {
+          "id": "B",
+          "text": "À gauche"
+        },
+        {
+          "id": "C",
+          "text": "Dans les deux branches"
+        },
+        {
+          "id": "D",
+          "text": "Au parent systématiquement"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation": "Seule cette branche peut contenir la clé cherchée.",
+      "source_urls": [
+        "https://revision-hbtn.soleiljaune.be/#cours/arbres-binaires-en-c/12-recherche-minimum-et-maximum-dans-un-bst",
+        "https://en.wikipedia.org/wiki/Binary_search_tree",
+        "https://web.stanford.edu/class/archive/cs/cs106b/cs106b.1258/lectures/21-trees/"
+      ],
+      "review_status": "a_verifier",
+      "review_flags": []
+    },
+    {
+      "id": "ARB-18-011-02",
+      "notion_id": "N18_011",
+      "legacy_notion_key": "18:11",
+      "theme": "Arbres binaires en C",
+      "notion": "Recherche, minimum et maximum dans un BST",
+      "question_type": "fondement",
+      "difficulty_internal": 1,
+      "answer_mode": "single",
+      "prompt": "Comment obtenir le minimum d'un BST non vide ? (Une seule réponse correcte.)",
+      "options": [
+        {
+          "id": "A",
+          "text": "Suivre right jusqu'au bout"
+        },
+        {
+          "id": "B",
+          "text": "Prendre la racine dans tous les cas"
+        },
+        {
+          "id": "C",
+          "text": "Prendre n'importe quelle feuille"
+        },
+        {
+          "id": "D",
+          "text": "Suivre left jusqu'à un nœud sans enfant gauche"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation": "Aucune clé plus petite ne reste à gauche.",
+      "source_urls": [
+        "https://revision-hbtn.soleiljaune.be/#cours/arbres-binaires-en-c/12-recherche-minimum-et-maximum-dans-un-bst",
+        "https://en.wikipedia.org/wiki/Binary_search_tree",
+        "https://web.stanford.edu/class/archive/cs/cs106b/cs106b.1258/lectures/21-trees/"
+      ],
+      "review_status": "a_verifier",
+      "review_flags": []
+    },
+    {
+      "id": "ARB-18-012-01",
+      "notion_id": "N18_012",
+      "legacy_notion_key": "18:12",
+      "theme": "Arbres binaires en C",
+      "notion": "Insertion dans un BST — pointeurs et allocation",
+      "question_type": "fondement",
+      "difficulty_internal": 1,
+      "answer_mode": "single",
+      "prompt": "Dans l'insertion BST du cours, que faire si malloc échoue ? (Une seule réponse correcte.)",
+      "options": [
+        {
+          "id": "A",
+          "text": "Écraser le lien avec NULL sans signaler"
+        },
+        {
+          "id": "B",
+          "text": "Déréférencer le pointeur renvoyé"
+        },
+        {
+          "id": "C",
+          "text": "Libérer le parent"
+        },
+        {
+          "id": "D",
+          "text": "Laisser l'arbre inchangé et signaler l'échec"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation": "Aucun lien n'a été modifié avant le succès.",
+      "source_urls": [
+        "https://revision-hbtn.soleiljaune.be/#cours/arbres-binaires-en-c/13-insertion-dans-un-bst-pointeurs-et-allocation",
+        "https://en.wikipedia.org/wiki/Binary_search_tree",
+        "https://web.stanford.edu/class/archive/cs/cs106b/cs106b.1258/lectures/21-trees/"
+      ],
+      "review_status": "a_verifier",
+      "review_flags": []
+    },
+    {
+      "id": "ARB-18-012-02",
+      "notion_id": "N18_012",
+      "legacy_notion_key": "18:12",
+      "theme": "Arbres binaires en C",
+      "notion": "Insertion dans un BST — pointeurs et allocation",
+      "question_type": "fondement",
+      "difficulty_internal": 1,
+      "answer_mode": "multiple",
+      "prompt": "Quelles affirmations sont exactes pour l'insertion à un lien NULL dans le BST du cours ? (Plusieurs réponses correctes.)",
+      "options": [
+        {
+          "id": "A",
+          "text": "Le doublon crée obligatoirement un deuxième nœud"
+        },
+        {
+          "id": "B",
+          "text": "L'arbre devient automatiquement équilibré"
+        },
+        {
+          "id": "C",
+          "text": "La clé détermine le chemin depuis la racine"
+        },
+        {
+          "id": "D",
+          "text": "Le nouveau nœud commence avec left et right à NULL"
+        }
+      ],
+      "correct_option_ids": [
+        "C",
+        "D"
+      ],
+      "explanation": "Les comparaisons choisissent gauche ou droite. Une insertion ordinaire crée une feuille.",
+      "source_urls": [
+        "https://revision-hbtn.soleiljaune.be/#cours/arbres-binaires-en-c/13-insertion-dans-un-bst-pointeurs-et-allocation",
+        "https://en.wikipedia.org/wiki/Binary_search_tree",
+        "https://web.stanford.edu/class/archive/cs/cs106b/cs106b.1258/lectures/21-trees/"
+      ],
+      "review_status": "a_verifier",
+      "review_flags": []
+    },
+    {
+      "id": "ARB-18-013-01",
+      "notion_id": "N18_013",
+      "legacy_notion_key": "18:13",
+      "theme": "Arbres binaires en C",
+      "notion": "Suppression dans un BST — zéro, un ou deux enfants",
+      "question_type": "fondement",
+      "difficulty_internal": 1,
+      "answer_mode": "single",
+      "prompt": "Pour supprimer un nœud BST ayant exactement un enfant, que doit devenir son lien entrant ? (Une seule réponse correcte.)",
+      "options": [
+        {
+          "id": "A",
+          "text": "L'adresse de la victime libérée"
+        },
+        {
+          "id": "B",
+          "text": "L'adresse de la racine"
+        },
+        {
+          "id": "C",
+          "text": "NULL dans tous les cas"
+        },
+        {
+          "id": "D",
+          "text": "L'adresse de l'enfant survivant"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation": "On reconnecte l'enfant avant de perdre l'accès à la victime.",
+      "source_urls": [
+        "https://revision-hbtn.soleiljaune.be/#cours/arbres-binaires-en-c/14-suppression-dans-un-bst-zero-un-ou-deux-enfants",
+        "https://en.wikipedia.org/wiki/Binary_search_tree",
+        "https://web.stanford.edu/class/archive/cs/cs106b/cs106b.1258/lectures/21-trees/"
+      ],
+      "review_status": "a_verifier",
+      "review_flags": []
+    },
+    {
+      "id": "ARB-18-013-02",
+      "notion_id": "N18_013",
+      "legacy_notion_key": "18:13",
+      "theme": "Arbres binaires en C",
+      "notion": "Suppression dans un BST — zéro, un ou deux enfants",
+      "question_type": "fondement",
+      "difficulty_internal": 1,
+      "answer_mode": "multiple",
+      "prompt": "Quels choix garantissent de conserver l'ordre d'un BST sans doublons lors du remplacement de la clé d'un nœud à deux enfants puis de la suppression du remplaçant à sa position initiale ? (Plusieurs réponses correctes.)",
+      "options": [
+        {
+          "id": "A",
+          "text": "Une clé quelconque du sous-arbre droit"
+        },
+        {
+          "id": "B",
+          "text": "Minimum du sous-arbre droit"
+        },
+        {
+          "id": "C",
+          "text": "Maximum du sous-arbre gauche"
+        },
+        {
+          "id": "D",
+          "text": "Une clé quelconque du sous-arbre gauche"
+        }
+      ],
+      "correct_option_ids": [
+        "B",
+        "C"
+      ],
+      "explanation": "C'est le successeur infixe. C'est le prédécesseur infixe.",
+      "source_urls": [
+        "https://revision-hbtn.soleiljaune.be/#cours/arbres-binaires-en-c/14-suppression-dans-un-bst-zero-un-ou-deux-enfants",
+        "https://en.wikipedia.org/wiki/Binary_search_tree",
+        "https://web.stanford.edu/class/archive/cs/cs106b/cs106b.1258/lectures/21-trees/"
+      ],
+      "review_status": "a_verifier",
+      "review_flags": []
+    },
+    {
+      "id": "ARB-18-014-01",
+      "notion_id": "N18_014",
+      "legacy_notion_key": "18:14",
+      "theme": "Arbres binaires en C",
+      "notion": "Libérer un arbre dynamique — postfixe et ownership",
+      "question_type": "fondement",
+      "difficulty_internal": 1,
+      "answer_mode": "single",
+      "prompt": "Après destroy(root) qui libère tous les nœuds dynamiques, que faut-il faire avec la variable propriétaire root pour représenter l'arbre vide ? (Une seule réponse correcte.)",
+      "options": [
+        {
+          "id": "A",
+          "text": "Supposer que tous les alias sont devenus NULL"
+        },
+        {
+          "id": "B",
+          "text": "La remettre à NULL"
+        },
+        {
+          "id": "C",
+          "text": "Lire root->left pour vérifier"
+        },
+        {
+          "id": "D",
+          "text": "Appeler à nouveau free(root) avant de la modifier"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation": "Elle ne doit plus désigner la mémoire libérée.",
+      "source_urls": [
+        "https://revision-hbtn.soleiljaune.be/#cours/arbres-binaires-en-c/15-liberer-un-arbre-dynamique-postfixe-et-ownership",
+        "https://en.wikipedia.org/wiki/Binary_search_tree",
+        "https://web.stanford.edu/class/archive/cs/cs106b/cs106b.1258/lectures/21-trees/"
+      ],
+      "review_status": "a_verifier",
+      "review_flags": []
+    },
+    {
+      "id": "ARB-18-014-02",
+      "notion_id": "N18_014",
+      "legacy_notion_key": "18:14",
+      "theme": "Arbres binaires en C",
+      "notion": "Libérer un arbre dynamique — postfixe et ownership",
+      "question_type": "fondement",
+      "difficulty_internal": 1,
+      "answer_mode": "multiple",
+      "prompt": "Quelles précautions s'appliquent à une destruction récursive postfixe ? (Plusieurs réponses correctes.)",
+      "options": [
+        {
+          "id": "A",
+          "text": "Traiter NULL comme cas de base"
+        },
+        {
+          "id": "B",
+          "text": "Libérer chaque nœud alloué une seule fois"
+        },
+        {
+          "id": "C",
+          "text": "Libérer les nœuds locaux avec free"
+        },
+        {
+          "id": "D",
+          "text": "Remonter par parent après avoir libéré le nœud"
+        }
+      ],
+      "correct_option_ids": [
+        "A",
+        "B"
+      ],
+      "explanation": "Un sous-arbre absent ne doit pas être déréférencé. Évite fuite et double libération.",
+      "source_urls": [
+        "https://revision-hbtn.soleiljaune.be/#cours/arbres-binaires-en-c/15-liberer-un-arbre-dynamique-postfixe-et-ownership",
+        "https://en.wikipedia.org/wiki/Binary_search_tree",
+        "https://web.stanford.edu/class/archive/cs/cs106b/cs106b.1258/lectures/21-trees/"
+      ],
+      "review_status": "a_verifier",
+      "review_flags": []
+    },
+    {
+      "id": "ARB-18-006-03",
+      "notion_id": "N18_006",
+      "legacy_notion_key": "18:6",
+      "theme": "Arbres binaires en C",
+      "notion": "Parcours préfixe — preorder (N G D)",
+      "question_type": "application",
+      "difficulty_internal": 2,
+      "answer_mode": "single",
+      "prompt": "Arbre de racine 8 : 8 a pour enfant gauche 3 ; 8 a pour enfant droit 10 ; 3 a pour enfant gauche 1 ; 3 a pour enfant droit 6. Tous les autres liens sont NULL. Quel est l'ordre du parcours préfixe ? (Une seule réponse correcte.)",
+      "options": [
+        {
+          "id": "A",
+          "text": "1 → 3 → 6 → 8 → 10"
+        },
+        {
+          "id": "B",
+          "text": "1 → 6 → 3 → 10 → 8"
+        },
+        {
+          "id": "C",
+          "text": "8 → 3 → 10 → 1 → 6"
+        },
+        {
+          "id": "D",
+          "text": "8 → 3 → 1 → 6 → 10"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation": "Cet ordre correspond au parcours préfixe de cet arbre : 8, 3, 1, 6, 10.",
+      "source_urls": [
+        "https://revision-hbtn.soleiljaune.be/#cours/arbres-binaires-en-c/7-parcours-prefixe-preorder-n-g-d",
+        "https://www.tutorialspoint.com/data_structures_algorithms/tree_traversal.htm",
+        "https://web.stanford.edu/class/archive/cs/cs106b/cs106b.1258/lectures/21-trees/"
+      ],
+      "review_status": "a_verifier",
+      "review_flags": []
+    },
+    {
+      "id": "ARB-18-007-03",
+      "notion_id": "N18_007",
+      "legacy_notion_key": "18:7",
+      "theme": "Arbres binaires en C",
+      "notion": "Parcours infixe — inorder (G N D)",
+      "question_type": "application",
+      "difficulty_internal": 2,
+      "answer_mode": "single",
+      "prompt": "Arbre de racine 8 : 8 a pour enfant gauche 3 ; 8 a pour enfant droit 10 ; 3 a pour enfant gauche 1 ; 3 a pour enfant droit 6. Tous les autres liens sont NULL. Quel est l'ordre du parcours infixe ? (Une seule réponse correcte.)",
+      "options": [
+        {
+          "id": "A",
+          "text": "1 → 6 → 3 → 10 → 8"
+        },
+        {
+          "id": "B",
+          "text": "8 → 3 → 10 → 1 → 6"
+        },
+        {
+          "id": "C",
+          "text": "8 → 3 → 1 → 6 → 10"
+        },
+        {
+          "id": "D",
+          "text": "1 → 3 → 6 → 8 → 10"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation": "Cet ordre correspond au parcours infixe de cet arbre : 1, 3, 6, 8, 10.",
+      "source_urls": [
+        "https://revision-hbtn.soleiljaune.be/#cours/arbres-binaires-en-c/8-parcours-infixe-inorder-g-n-d",
+        "https://www.tutorialspoint.com/data_structures_algorithms/tree_traversal.htm",
+        "https://web.stanford.edu/class/archive/cs/cs106b/cs106b.1258/lectures/21-trees/"
+      ],
+      "review_status": "a_verifier",
+      "review_flags": []
+    },
+    {
+      "id": "ARB-18-008-03",
+      "notion_id": "N18_008",
+      "legacy_notion_key": "18:8",
+      "theme": "Arbres binaires en C",
+      "notion": "Parcours postfixe — postorder (G D N)",
+      "question_type": "application",
+      "difficulty_internal": 2,
+      "answer_mode": "single",
+      "prompt": "Arbre de racine 8 : 8 a pour enfant gauche 3 ; 8 a pour enfant droit 10 ; 3 a pour enfant gauche 1 ; 3 a pour enfant droit 6. Tous les autres liens sont NULL. Quel est l'ordre du parcours postfixe ? (Une seule réponse correcte.)",
+      "options": [
+        {
+          "id": "A",
+          "text": "8 → 3 → 10 → 1 → 6"
+        },
+        {
+          "id": "B",
+          "text": "8 → 3 → 1 → 6 → 10"
+        },
+        {
+          "id": "C",
+          "text": "1 → 3 → 6 → 8 → 10"
+        },
+        {
+          "id": "D",
+          "text": "1 → 6 → 3 → 10 → 8"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation": "Cet ordre correspond au parcours postfixe de cet arbre : 1, 6, 3, 10, 8.",
+      "source_urls": [
+        "https://revision-hbtn.soleiljaune.be/#cours/arbres-binaires-en-c/9-parcours-postfixe-postorder-g-d-n",
+        "https://www.tutorialspoint.com/data_structures_algorithms/tree_traversal.htm",
+        "https://web.stanford.edu/class/archive/cs/cs106b/cs106b.1258/lectures/21-trees/"
+      ],
+      "review_status": "a_verifier",
+      "review_flags": []
+    },
+    {
+      "id": "ARB-18-009-03",
+      "notion_id": "N18_009",
+      "legacy_notion_key": "18:9",
+      "theme": "Arbres binaires en C",
+      "notion": "Parcours en largeur — level order et file FIFO",
+      "question_type": "application",
+      "difficulty_internal": 2,
+      "answer_mode": "single",
+      "prompt": "Arbre de racine 8 : 8 a pour enfant gauche 3 ; 8 a pour enfant droit 10 ; 3 a pour enfant gauche 1 ; 3 a pour enfant droit 6. Tous les autres liens sont NULL. Quel est l'ordre du parcours en largeur ? (Une seule réponse correcte.)",
+      "options": [
+        {
+          "id": "A",
+          "text": "8 → 3 → 1 → 6 → 10"
+        },
+        {
+          "id": "B",
+          "text": "1 → 3 → 6 → 8 → 10"
+        },
+        {
+          "id": "C",
+          "text": "1 → 6 → 3 → 10 → 8"
+        },
+        {
+          "id": "D",
+          "text": "8 → 3 → 10 → 1 → 6"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation": "Cet ordre correspond au parcours en largeur de cet arbre : 8, 3, 10, 1, 6.",
+      "source_urls": [
+        "https://revision-hbtn.soleiljaune.be/#cours/arbres-binaires-en-c/10-parcours-en-largeur-level-order-et-file-fifo",
+        "https://www.tutorialspoint.com/data_structures_algorithms/tree_traversal.htm",
+        "https://web.stanford.edu/class/archive/cs/cs106b/cs106b.1258/lectures/21-trees/"
+      ],
+      "review_status": "a_verifier",
+      "review_flags": []
+    },
+    {
+      "id": "ARB-18-006-04",
+      "notion_id": "N18_006",
+      "legacy_notion_key": "18:6",
+      "theme": "Arbres binaires en C",
+      "notion": "Parcours préfixe — preorder (N G D)",
+      "question_type": "application",
+      "difficulty_internal": 2,
+      "answer_mode": "single",
+      "prompt": "Arbre de racine 7 : 7 a pour enfant gauche 2 ; 7 a pour enfant droit 12 ; 2 a pour enfant droit 5 ; 12 a pour enfant gauche 9. Tous les autres liens sont NULL. Quel est l'ordre du parcours préfixe ? (Une seule réponse correcte.)",
+      "options": [
+        {
+          "id": "A",
+          "text": "5 → 2 → 9 → 12 → 7"
+        },
+        {
+          "id": "B",
+          "text": "7 → 2 → 12 → 5 → 9"
+        },
+        {
+          "id": "C",
+          "text": "7 → 2 → 5 → 12 → 9"
+        },
+        {
+          "id": "D",
+          "text": "2 → 5 → 7 → 9 → 12"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation": "Cet ordre correspond au parcours préfixe de cet arbre : 7, 2, 5, 12, 9.",
+      "source_urls": [
+        "https://revision-hbtn.soleiljaune.be/#cours/arbres-binaires-en-c/7-parcours-prefixe-preorder-n-g-d",
+        "https://www.tutorialspoint.com/data_structures_algorithms/tree_traversal.htm",
+        "https://web.stanford.edu/class/archive/cs/cs106b/cs106b.1258/lectures/21-trees/"
+      ],
+      "review_status": "a_verifier",
+      "review_flags": []
+    },
+    {
+      "id": "ARB-18-007-04",
+      "notion_id": "N18_007",
+      "legacy_notion_key": "18:7",
+      "theme": "Arbres binaires en C",
+      "notion": "Parcours infixe — inorder (G N D)",
+      "question_type": "application",
+      "difficulty_internal": 2,
+      "answer_mode": "single",
+      "prompt": "Arbre de racine 7 : 7 a pour enfant gauche 2 ; 7 a pour enfant droit 12 ; 2 a pour enfant droit 5 ; 12 a pour enfant gauche 9. Tous les autres liens sont NULL. Quel est l'ordre du parcours infixe ? (Une seule réponse correcte.)",
+      "options": [
+        {
+          "id": "A",
+          "text": "7 → 2 → 12 → 5 → 9"
+        },
+        {
+          "id": "B",
+          "text": "7 → 2 → 5 → 12 → 9"
+        },
+        {
+          "id": "C",
+          "text": "2 → 5 → 7 → 9 → 12"
+        },
+        {
+          "id": "D",
+          "text": "5 → 2 → 9 → 12 → 7"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation": "Cet ordre correspond au parcours infixe de cet arbre : 2, 5, 7, 9, 12.",
+      "source_urls": [
+        "https://revision-hbtn.soleiljaune.be/#cours/arbres-binaires-en-c/8-parcours-infixe-inorder-g-n-d",
+        "https://www.tutorialspoint.com/data_structures_algorithms/tree_traversal.htm",
+        "https://web.stanford.edu/class/archive/cs/cs106b/cs106b.1258/lectures/21-trees/"
+      ],
+      "review_status": "a_verifier",
+      "review_flags": []
+    },
+    {
+      "id": "ARB-18-008-04",
+      "notion_id": "N18_008",
+      "legacy_notion_key": "18:8",
+      "theme": "Arbres binaires en C",
+      "notion": "Parcours postfixe — postorder (G D N)",
+      "question_type": "application",
+      "difficulty_internal": 2,
+      "answer_mode": "single",
+      "prompt": "Arbre de racine 7 : 7 a pour enfant gauche 2 ; 7 a pour enfant droit 12 ; 2 a pour enfant droit 5 ; 12 a pour enfant gauche 9. Tous les autres liens sont NULL. Quel est l'ordre du parcours postfixe ? (Une seule réponse correcte.)",
+      "options": [
+        {
+          "id": "A",
+          "text": "7 → 2 → 5 → 12 → 9"
+        },
+        {
+          "id": "B",
+          "text": "2 → 5 → 7 → 9 → 12"
+        },
+        {
+          "id": "C",
+          "text": "5 → 2 → 9 → 12 → 7"
+        },
+        {
+          "id": "D",
+          "text": "7 → 2 → 12 → 5 → 9"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation": "Cet ordre correspond au parcours postfixe de cet arbre : 5, 2, 9, 12, 7.",
+      "source_urls": [
+        "https://revision-hbtn.soleiljaune.be/#cours/arbres-binaires-en-c/9-parcours-postfixe-postorder-g-d-n",
+        "https://www.tutorialspoint.com/data_structures_algorithms/tree_traversal.htm",
+        "https://web.stanford.edu/class/archive/cs/cs106b/cs106b.1258/lectures/21-trees/"
+      ],
+      "review_status": "a_verifier",
+      "review_flags": []
+    },
+    {
+      "id": "ARB-18-009-04",
+      "notion_id": "N18_009",
+      "legacy_notion_key": "18:9",
+      "theme": "Arbres binaires en C",
+      "notion": "Parcours en largeur — level order et file FIFO",
+      "question_type": "application",
+      "difficulty_internal": 2,
+      "answer_mode": "single",
+      "prompt": "Arbre de racine 7 : 7 a pour enfant gauche 2 ; 7 a pour enfant droit 12 ; 2 a pour enfant droit 5 ; 12 a pour enfant gauche 9. Tous les autres liens sont NULL. Quel est l'ordre du parcours en largeur ? (Une seule réponse correcte.)",
+      "options": [
+        {
+          "id": "A",
+          "text": "2 → 5 → 7 → 9 → 12"
+        },
+        {
+          "id": "B",
+          "text": "5 → 2 → 9 → 12 → 7"
+        },
+        {
+          "id": "C",
+          "text": "7 → 2 → 12 → 5 → 9"
+        },
+        {
+          "id": "D",
+          "text": "7 → 2 → 5 → 12 → 9"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation": "Cet ordre correspond au parcours en largeur de cet arbre : 7, 2, 12, 5, 9.",
+      "source_urls": [
+        "https://revision-hbtn.soleiljaune.be/#cours/arbres-binaires-en-c/10-parcours-en-largeur-level-order-et-file-fifo",
+        "https://www.tutorialspoint.com/data_structures_algorithms/tree_traversal.htm",
+        "https://web.stanford.edu/class/archive/cs/cs106b/cs106b.1258/lectures/21-trees/"
+      ],
+      "review_status": "a_verifier",
+      "review_flags": []
+    },
+    {
+      "id": "ARB-18-006-05",
+      "notion_id": "N18_006",
+      "legacy_notion_key": "18:6",
+      "theme": "Arbres binaires en C",
+      "notion": "Parcours préfixe — preorder (N G D)",
+      "question_type": "application",
+      "difficulty_internal": 2,
+      "answer_mode": "single",
+      "prompt": "Arbre de racine 9 : 9 a pour enfant gauche 4 ; 9 a pour enfant droit 11 ; 4 a pour enfant gauche 2 ; 4 a pour enfant droit 6. Tous les autres liens sont NULL. Quel est l'ordre du parcours préfixe ? (Une seule réponse correcte.)",
+      "options": [
+        {
+          "id": "A",
+          "text": "9 → 4 → 11 → 2 → 6"
+        },
+        {
+          "id": "B",
+          "text": "9 → 4 → 2 → 6 → 11"
+        },
+        {
+          "id": "C",
+          "text": "2 → 4 → 6 → 9 → 11"
+        },
+        {
+          "id": "D",
+          "text": "2 → 6 → 4 → 11 → 9"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation": "Cet ordre correspond au parcours préfixe de cet arbre : 9, 4, 2, 6, 11.",
+      "source_urls": [
+        "https://revision-hbtn.soleiljaune.be/#cours/arbres-binaires-en-c/7-parcours-prefixe-preorder-n-g-d",
+        "https://www.tutorialspoint.com/data_structures_algorithms/tree_traversal.htm",
+        "https://web.stanford.edu/class/archive/cs/cs106b/cs106b.1258/lectures/21-trees/"
+      ],
+      "review_status": "a_verifier",
+      "review_flags": []
+    },
+    {
+      "id": "ARB-18-007-05",
+      "notion_id": "N18_007",
+      "legacy_notion_key": "18:7",
+      "theme": "Arbres binaires en C",
+      "notion": "Parcours infixe — inorder (G N D)",
+      "question_type": "application",
+      "difficulty_internal": 2,
+      "answer_mode": "single",
+      "prompt": "Arbre de racine 9 : 9 a pour enfant gauche 4 ; 9 a pour enfant droit 11 ; 4 a pour enfant gauche 2 ; 4 a pour enfant droit 6. Tous les autres liens sont NULL. Quel est l'ordre du parcours infixe ? (Une seule réponse correcte.)",
+      "options": [
+        {
+          "id": "A",
+          "text": "9 → 4 → 2 → 6 → 11"
+        },
+        {
+          "id": "B",
+          "text": "2 → 4 → 6 → 9 → 11"
+        },
+        {
+          "id": "C",
+          "text": "2 → 6 → 4 → 11 → 9"
+        },
+        {
+          "id": "D",
+          "text": "9 → 4 → 11 → 2 → 6"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation": "Cet ordre correspond au parcours infixe de cet arbre : 2, 4, 6, 9, 11.",
+      "source_urls": [
+        "https://revision-hbtn.soleiljaune.be/#cours/arbres-binaires-en-c/8-parcours-infixe-inorder-g-n-d",
+        "https://www.tutorialspoint.com/data_structures_algorithms/tree_traversal.htm",
+        "https://web.stanford.edu/class/archive/cs/cs106b/cs106b.1258/lectures/21-trees/"
+      ],
+      "review_status": "a_verifier",
+      "review_flags": []
+    },
+    {
+      "id": "ARB-18-008-05",
+      "notion_id": "N18_008",
+      "legacy_notion_key": "18:8",
+      "theme": "Arbres binaires en C",
+      "notion": "Parcours postfixe — postorder (G D N)",
+      "question_type": "application",
+      "difficulty_internal": 2,
+      "answer_mode": "single",
+      "prompt": "Arbre de racine 9 : 9 a pour enfant gauche 4 ; 9 a pour enfant droit 11 ; 4 a pour enfant gauche 2 ; 4 a pour enfant droit 6. Tous les autres liens sont NULL. Quel est l'ordre du parcours postfixe ? (Une seule réponse correcte.)",
+      "options": [
+        {
+          "id": "A",
+          "text": "2 → 4 → 6 → 9 → 11"
+        },
+        {
+          "id": "B",
+          "text": "2 → 6 → 4 → 11 → 9"
+        },
+        {
+          "id": "C",
+          "text": "9 → 4 → 11 → 2 → 6"
+        },
+        {
+          "id": "D",
+          "text": "9 → 4 → 2 → 6 → 11"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation": "Cet ordre correspond au parcours postfixe de cet arbre : 2, 6, 4, 11, 9.",
+      "source_urls": [
+        "https://revision-hbtn.soleiljaune.be/#cours/arbres-binaires-en-c/9-parcours-postfixe-postorder-g-d-n",
+        "https://www.tutorialspoint.com/data_structures_algorithms/tree_traversal.htm",
+        "https://web.stanford.edu/class/archive/cs/cs106b/cs106b.1258/lectures/21-trees/"
+      ],
+      "review_status": "a_verifier",
+      "review_flags": []
+    },
+    {
+      "id": "ARB-18-009-05",
+      "notion_id": "N18_009",
+      "legacy_notion_key": "18:9",
+      "theme": "Arbres binaires en C",
+      "notion": "Parcours en largeur — level order et file FIFO",
+      "question_type": "application",
+      "difficulty_internal": 2,
+      "answer_mode": "single",
+      "prompt": "Arbre de racine 9 : 9 a pour enfant gauche 4 ; 9 a pour enfant droit 11 ; 4 a pour enfant gauche 2 ; 4 a pour enfant droit 6. Tous les autres liens sont NULL. Quel est l'ordre du parcours en largeur ? (Une seule réponse correcte.)",
+      "options": [
+        {
+          "id": "A",
+          "text": "2 → 6 → 4 → 11 → 9"
+        },
+        {
+          "id": "B",
+          "text": "9 → 4 → 11 → 2 → 6"
+        },
+        {
+          "id": "C",
+          "text": "9 → 4 → 2 → 6 → 11"
+        },
+        {
+          "id": "D",
+          "text": "2 → 4 → 6 → 9 → 11"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation": "Cet ordre correspond au parcours en largeur de cet arbre : 9, 4, 11, 2, 6.",
+      "source_urls": [
+        "https://revision-hbtn.soleiljaune.be/#cours/arbres-binaires-en-c/10-parcours-en-largeur-level-order-et-file-fifo",
+        "https://www.tutorialspoint.com/data_structures_algorithms/tree_traversal.htm",
+        "https://web.stanford.edu/class/archive/cs/cs106b/cs106b.1258/lectures/21-trees/"
+      ],
+      "review_status": "a_verifier",
+      "review_flags": []
+    },
+    {
+      "id": "CMP-12-013-01",
+      "notion_id": "N12_013",
+      "legacy_notion_key": "12:13",
+      "theme": "Mesures et performance",
+      "notion": "Big O, Omega et Theta — notations asymptotiques",
+      "question_type": "fondement",
+      "difficulty_internal": 1,
+      "answer_mode": "multiple",
+      "prompt": "Si T(n) = 3n + 7, quelles bornes sont valides asymptotiquement ? (Plusieurs réponses correctes.)",
+      "options": [
+        {
+          "id": "A",
+          "text": "O(n²)"
+        },
+        {
+          "id": "B",
+          "text": "Θ(1)"
+        },
+        {
+          "id": "C",
+          "text": "O(n)"
+        },
+        {
+          "id": "D",
+          "text": "Θ(n)"
+        }
+      ],
+      "correct_option_ids": [
+        "A",
+        "C",
+        "D"
+      ],
+      "explanation": "C'est une borne supérieure valide mais non serrée. Une constante fois n suffit au-delà d'un seuil. La croissance est encadrée par deux multiples positifs de n.",
+      "source_urls": [
+        "https://revision-hbtn.soleiljaune.be/#cours/mesures-et-performance/14-big-o-omega-et-theta-notations-asymptotiques",
+        "https://ocw.mit.edu/courses/6-100l-introduction-to-cs-and-programming-using-python-fall-2022/pages/lecture-22-big-oh-and-theta/",
+        "https://ocw.mit.edu/courses/6-0001-introduction-to-computer-science-and-programming-in-python-fall-2016/resources/lecture-10-understanding-program-efficiency-part-1/"
+      ],
+      "review_status": "a_verifier",
+      "review_flags": []
+    },
+    {
+      "id": "CMP-12-013-02",
+      "notion_id": "N12_013",
+      "legacy_notion_key": "12:13",
+      "theme": "Mesures et performance",
+      "notion": "Big O, Omega et Theta — notations asymptotiques",
+      "question_type": "fondement",
+      "difficulty_internal": 1,
+      "answer_mode": "single",
+      "prompt": "Que signifie Big O dans l'analyse asymptotique d'un coût non négatif ? (Une seule réponse correcte.)",
+      "options": [
+        {
+          "id": "A",
+          "text": "Toujours le meilleur cas"
+        },
+        {
+          "id": "B",
+          "text": "Une borne supérieure à partir d'un seuil"
+        },
+        {
+          "id": "C",
+          "text": "Une durée exacte en secondes"
+        },
+        {
+          "id": "D",
+          "text": "Une borne inférieure uniquement"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation": "Le coût est au plus un multiple constant de la fonction de référence.",
+      "source_urls": [
+        "https://revision-hbtn.soleiljaune.be/#cours/mesures-et-performance/14-big-o-omega-et-theta-notations-asymptotiques",
+        "https://ocw.mit.edu/courses/6-100l-introduction-to-cs-and-programming-using-python-fall-2022/pages/lecture-22-big-oh-and-theta/",
+        "https://ocw.mit.edu/courses/6-0001-introduction-to-computer-science-and-programming-in-python-fall-2016/resources/lecture-10-understanding-program-efficiency-part-1/"
+      ],
+      "review_status": "a_verifier",
+      "review_flags": []
+    },
+    {
+      "id": "CMP-12-014-01",
+      "notion_id": "N12_014",
+      "legacy_notion_key": "12:14",
+      "theme": "Mesures et performance",
+      "notion": "Classes de complexité — constante, logarithmique et linéaire",
+      "question_type": "fondement",
+      "difficulty_internal": 1,
+      "answer_mode": "single",
+      "prompt": "Combien de divisions entières par deux faut-il pour passer de 64 à 1 ? (Une seule réponse correcte.)",
+      "options": [
+        {
+          "id": "A",
+          "text": "64"
+        },
+        {
+          "id": "B",
+          "text": "5"
+        },
+        {
+          "id": "C",
+          "text": "6"
+        },
+        {
+          "id": "D",
+          "text": "32"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation": "64 = 2^6 : six divisions.",
+      "source_urls": [
+        "https://revision-hbtn.soleiljaune.be/#cours/mesures-et-performance/15-classes-de-complexite-constante-logarithmique-et-lineaire",
+        "https://ocw.mit.edu/courses/6-100l-introduction-to-cs-and-programming-using-python-fall-2022/pages/lecture-22-big-oh-and-theta/",
+        "https://ocw.mit.edu/courses/6-0001-introduction-to-computer-science-and-programming-in-python-fall-2016/resources/lecture-10-understanding-program-efficiency-part-1/"
+      ],
+      "review_status": "a_verifier",
+      "review_flags": []
+    },
+    {
+      "id": "CMP-12-014-02",
+      "notion_id": "N12_014",
+      "legacy_notion_key": "12:14",
+      "theme": "Mesures et performance",
+      "notion": "Classes de complexité — constante, logarithmique et linéaire",
+      "question_type": "fondement",
+      "difficulty_internal": 1,
+      "answer_mode": "single",
+      "prompt": "Quelle est la complexité temporelle serrée d'un accès direct à une case valide d'un tableau, dans le modèle usuel ? (Une seule réponse correcte.)",
+      "options": [
+        {
+          "id": "A",
+          "text": "Θ(1)"
+        },
+        {
+          "id": "B",
+          "text": "Θ(n)"
+        },
+        {
+          "id": "C",
+          "text": "Θ(log n)"
+        },
+        {
+          "id": "D",
+          "text": "Θ(n²)"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation": "L'adresse est calculée sans parcourir le tableau.",
+      "source_urls": [
+        "https://revision-hbtn.soleiljaune.be/#cours/mesures-et-performance/15-classes-de-complexite-constante-logarithmique-et-lineaire",
+        "https://ocw.mit.edu/courses/6-100l-introduction-to-cs-and-programming-using-python-fall-2022/pages/lecture-22-big-oh-and-theta/",
+        "https://ocw.mit.edu/courses/6-0001-introduction-to-computer-science-and-programming-in-python-fall-2016/resources/lecture-10-understanding-program-efficiency-part-1/"
+      ],
+      "review_status": "a_verifier",
+      "review_flags": []
+    },
+    {
+      "id": "CMP-12-015-01",
+      "notion_id": "N12_015",
+      "legacy_notion_key": "12:15",
+      "theme": "Mesures et performance",
+      "notion": "Boucles imbriquées et classes n log n, quadratique, exponentielle",
+      "question_type": "fondement",
+      "difficulty_internal": 1,
+      "answer_mode": "single",
+      "prompt": "Deux boucles successives exécutent chacune n traitements constants. Quel est le coût serré ? (Une seule réponse correcte.)",
+      "options": [
+        {
+          "id": "A",
+          "text": "Θ(n²)"
+        },
+        {
+          "id": "B",
+          "text": "Θ(n)"
+        },
+        {
+          "id": "C",
+          "text": "Θ(log n)"
+        },
+        {
+          "id": "D",
+          "text": "Θ(1)"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation": "2n est une croissance linéaire.",
+      "source_urls": [
+        "https://revision-hbtn.soleiljaune.be/#cours/mesures-et-performance/16-boucles-imbriquees-et-classes-n-log-n-quadratique-exponentielle",
+        "https://ocw.mit.edu/courses/6-100l-introduction-to-cs-and-programming-using-python-fall-2022/pages/lecture-22-big-oh-and-theta/",
+        "https://ocw.mit.edu/courses/6-0001-introduction-to-computer-science-and-programming-in-python-fall-2016/resources/lecture-10-understanding-program-efficiency-part-1/"
+      ],
+      "review_status": "a_verifier",
+      "review_flags": []
+    },
+    {
+      "id": "CMP-12-015-02",
+      "notion_id": "N12_015",
+      "legacy_notion_key": "12:15",
+      "theme": "Mesures et performance",
+      "notion": "Boucles imbriquées et classes n log n, quadratique, exponentielle",
+      "question_type": "fondement",
+      "difficulty_internal": 1,
+      "answer_mode": "single",
+      "prompt": "Une boucle externe effectue n tours ; à chaque tour une boucle interne divise n par deux jusqu'à 1. Quelle est la complexité serrée pour n >= 2 ? (Une seule réponse correcte.)",
+      "options": [
+        {
+          "id": "A",
+          "text": "Θ(n²)"
+        },
+        {
+          "id": "B",
+          "text": "Θ(n)"
+        },
+        {
+          "id": "C",
+          "text": "Θ(log n)"
+        },
+        {
+          "id": "D",
+          "text": "Θ(n log n)"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation": "n fois un nombre logarithmique d'itérations.",
+      "source_urls": [
+        "https://revision-hbtn.soleiljaune.be/#cours/mesures-et-performance/16-boucles-imbriquees-et-classes-n-log-n-quadratique-exponentielle",
+        "https://ocw.mit.edu/courses/6-100l-introduction-to-cs-and-programming-using-python-fall-2022/pages/lecture-22-big-oh-and-theta/",
+        "https://ocw.mit.edu/courses/6-0001-introduction-to-computer-science-and-programming-in-python-fall-2016/resources/lecture-10-understanding-program-efficiency-part-1/"
+      ],
+      "review_status": "a_verifier",
+      "review_flags": []
+    },
+    {
+      "id": "CMP-12-016-01",
+      "notion_id": "N12_016",
+      "legacy_notion_key": "12:16",
+      "theme": "Mesures et performance",
+      "notion": "Meilleur cas, pire cas et cas moyen",
+      "question_type": "fondement",
+      "difficulty_internal": 1,
+      "answer_mode": "multiple",
+      "prompt": "Dans une recherche linéaire s'arrêtant à la première occurrence, quels coûts serrés sont possibles pour le nombre de comparaisons ? (Plusieurs réponses correctes.)",
+      "options": [
+        {
+          "id": "A",
+          "text": "Pire cas Θ(n)"
+        },
+        {
+          "id": "B",
+          "text": "Meilleur cas Θ(n²)"
+        },
+        {
+          "id": "C",
+          "text": "Pire cas Θ(log n)"
+        },
+        {
+          "id": "D",
+          "text": "Meilleur cas Θ(1)"
+        }
+      ],
+      "correct_option_ids": [
+        "A",
+        "D"
+      ],
+      "explanation": "Une clé absente impose de vérifier n cases. La première case contient la clé.",
+      "source_urls": [
+        "https://revision-hbtn.soleiljaune.be/#cours/mesures-et-performance/17-meilleur-cas-pire-cas-et-cas-moyen",
+        "https://ocw.mit.edu/courses/6-100l-introduction-to-cs-and-programming-using-python-fall-2022/pages/lecture-22-big-oh-and-theta/",
+        "https://ocw.mit.edu/courses/6-0001-introduction-to-computer-science-and-programming-in-python-fall-2016/resources/lecture-10-understanding-program-efficiency-part-1/"
+      ],
+      "review_status": "a_verifier",
+      "review_flags": []
+    },
+    {
+      "id": "CMP-12-016-02",
+      "notion_id": "N12_016",
+      "legacy_notion_key": "12:16",
+      "theme": "Mesures et performance",
+      "notion": "Meilleur cas, pire cas et cas moyen",
+      "question_type": "fondement",
+      "difficulty_internal": 1,
+      "answer_mode": "single",
+      "prompt": "Pour une clé garantie présente à une position uniforme parmi n cases, quelle est la moyenne des comparaisons d'une recherche linéaire ? (Une seule réponse correcte.)",
+      "options": [
+        {
+          "id": "A",
+          "text": "1"
+        },
+        {
+          "id": "B",
+          "text": "log₂ n"
+        },
+        {
+          "id": "C",
+          "text": "(n+1)/2"
+        },
+        {
+          "id": "D",
+          "text": "n"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation": "Moyenne des entiers de 1 à n.",
+      "source_urls": [
+        "https://revision-hbtn.soleiljaune.be/#cours/mesures-et-performance/17-meilleur-cas-pire-cas-et-cas-moyen",
+        "https://ocw.mit.edu/courses/6-100l-introduction-to-cs-and-programming-using-python-fall-2022/pages/lecture-22-big-oh-and-theta/",
+        "https://ocw.mit.edu/courses/6-0001-introduction-to-computer-science-and-programming-in-python-fall-2016/resources/lecture-10-understanding-program-efficiency-part-1/"
+      ],
+      "review_status": "a_verifier",
+      "review_flags": []
+    },
+    {
+      "id": "CMP-12-017-01",
+      "notion_id": "N12_017",
+      "legacy_notion_key": "12:17",
+      "theme": "Mesures et performance",
+      "notion": "Complexité spatiale — mémoire totale et auxiliaire",
+      "question_type": "fondement",
+      "difficulty_internal": 1,
+      "answer_mode": "single",
+      "prompt": "Un parcours itératif d'un tableau de n entiers utilise uniquement un indice et un compteur. Quel est son espace auxiliaire serré, hors entrée et sortie ? (Une seule réponse correcte.)",
+      "options": [
+        {
+          "id": "A",
+          "text": "Θ(log n)"
+        },
+        {
+          "id": "B",
+          "text": "Θ(n²)"
+        },
+        {
+          "id": "C",
+          "text": "Θ(n)"
+        },
+        {
+          "id": "D",
+          "text": "Θ(1)"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation": "Le nombre de variables supplémentaires est constant.",
+      "source_urls": [
+        "https://revision-hbtn.soleiljaune.be/#cours/mesures-et-performance/18-complexite-spatiale-memoire-totale-et-auxiliaire",
+        "https://ocw.mit.edu/courses/6-100l-introduction-to-cs-and-programming-using-python-fall-2022/pages/lecture-22-big-oh-and-theta/",
+        "https://ocw.mit.edu/courses/6-0001-introduction-to-computer-science-and-programming-in-python-fall-2016/resources/lecture-10-understanding-program-efficiency-part-1/"
+      ],
+      "review_status": "a_verifier",
+      "review_flags": []
+    },
+    {
+      "id": "CMP-12-017-02",
+      "notion_id": "N12_017",
+      "legacy_notion_key": "12:17",
+      "theme": "Mesures et performance",
+      "notion": "Complexité spatiale — mémoire totale et auxiliaire",
+      "question_type": "fondement",
+      "difficulty_internal": 1,
+      "answer_mode": "multiple",
+      "prompt": "Quelles ressources comptent normalement dans l'espace auxiliaire ? (Plusieurs réponses correctes.)",
+      "options": [
+        {
+          "id": "A",
+          "text": "Le nombre total de comparaisons en tant que tel"
+        },
+        {
+          "id": "B",
+          "text": "Les cadres d'appels récursifs actifs"
+        },
+        {
+          "id": "C",
+          "text": "Un tableau temporaire créé par l'algorithme"
+        },
+        {
+          "id": "D",
+          "text": "Le tableau d'entrée déjà fourni, si l'on exclut explicitement l'entrée"
+        }
+      ],
+      "correct_option_ids": [
+        "B",
+        "C"
+      ],
+      "explanation": "Ils occupent la pile d'exécution. Il s'agit de mémoire supplémentaire.",
+      "source_urls": [
+        "https://revision-hbtn.soleiljaune.be/#cours/mesures-et-performance/18-complexite-spatiale-memoire-totale-et-auxiliaire",
+        "https://ocw.mit.edu/courses/6-100l-introduction-to-cs-and-programming-using-python-fall-2022/pages/lecture-22-big-oh-and-theta/",
+        "https://ocw.mit.edu/courses/6-0001-introduction-to-computer-science-and-programming-in-python-fall-2016/resources/lecture-10-understanding-program-efficiency-part-1/"
+      ],
+      "review_status": "a_verifier",
+      "review_flags": []
+    },
+    {
+      "id": "CMP-18-015-01",
+      "notion_id": "N18_015",
+      "legacy_notion_key": "18:15",
+      "theme": "Arbres binaires en C",
+      "notion": "Big O des arbres — recherche, insertion et suppression",
+      "question_type": "fondement",
+      "difficulty_internal": 1,
+      "answer_mode": "single",
+      "prompt": "Dans un BST de n nœuds en chaîne, quel est le pire coût serré de recherche d'une clé ? (Une seule réponse correcte.)",
+      "options": [
+        {
+          "id": "A",
+          "text": "Θ(log n)"
+        },
+        {
+          "id": "B",
+          "text": "Θ(n)"
+        },
+        {
+          "id": "C",
+          "text": "Θ(1)"
+        },
+        {
+          "id": "D",
+          "text": "Θ(n²)"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation": "Une recherche peut visiter tous les nœuds.",
+      "source_urls": [
+        "https://revision-hbtn.soleiljaune.be/#cours/arbres-binaires-en-c/16-big-o-des-arbres-recherche-insertion-et-suppression",
+        "https://ocw.mit.edu/courses/6-100l-introduction-to-cs-and-programming-using-python-fall-2022/pages/lecture-22-big-oh-and-theta/",
+        "https://ocw.mit.edu/courses/6-0001-introduction-to-computer-science-and-programming-in-python-fall-2016/resources/lecture-10-understanding-program-efficiency-part-1/"
+      ],
+      "review_status": "a_verifier",
+      "review_flags": []
+    },
+    {
+      "id": "CMP-18-015-02",
+      "notion_id": "N18_015",
+      "legacy_notion_key": "18:15",
+      "theme": "Arbres binaires en C",
+      "notion": "Big O des arbres — recherche, insertion et suppression",
+      "question_type": "fondement",
+      "difficulty_internal": 1,
+      "answer_mode": "single",
+      "prompt": "Dans un arbre binaire non ordonné, même parfaitement équilibré, quel est le pire coût serré d'une recherche de valeur sans index supplémentaire ? (Une seule réponse correcte.)",
+      "options": [
+        {
+          "id": "A",
+          "text": "Θ(n)"
+        },
+        {
+          "id": "B",
+          "text": "Θ(1)"
+        },
+        {
+          "id": "C",
+          "text": "Θ(n²)"
+        },
+        {
+          "id": "D",
+          "text": "Θ(log n)"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation": "Il peut être nécessaire de visiter chaque nœud.",
+      "source_urls": [
+        "https://revision-hbtn.soleiljaune.be/#cours/arbres-binaires-en-c/16-big-o-des-arbres-recherche-insertion-et-suppression",
+        "https://ocw.mit.edu/courses/6-100l-introduction-to-cs-and-programming-using-python-fall-2022/pages/lecture-22-big-oh-and-theta/",
+        "https://ocw.mit.edu/courses/6-0001-introduction-to-computer-science-and-programming-in-python-fall-2016/resources/lecture-10-understanding-program-efficiency-part-1/"
+      ],
+      "review_status": "a_verifier",
+      "review_flags": []
+    },
+    {
+      "id": "CMP-18-015-03",
+      "notion_id": "N18_015",
+      "legacy_notion_key": "18:15",
+      "theme": "Arbres binaires en C",
+      "notion": "Big O des arbres — recherche, insertion et suppression",
+      "question_type": "fondement",
+      "difficulty_internal": 1,
+      "answer_mode": "single",
+      "prompt": "Pour un BST non vide de hauteur h en arêtes, combien de nœuds au maximum une recherche ordinaire peut-elle visiter ? (Une seule réponse correcte.)",
+      "options": [
+        {
+          "id": "A",
+          "text": "2h+1"
+        },
+        {
+          "id": "B",
+          "text": "2^h"
+        },
+        {
+          "id": "C",
+          "text": "h"
+        },
+        {
+          "id": "D",
+          "text": "h+1"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation": "La racine et les h descendants du chemin maximal.",
+      "source_urls": [
+        "https://revision-hbtn.soleiljaune.be/#cours/arbres-binaires-en-c/16-big-o-des-arbres-recherche-insertion-et-suppression",
+        "https://ocw.mit.edu/courses/6-100l-introduction-to-cs-and-programming-using-python-fall-2022/pages/lecture-22-big-oh-and-theta/",
+        "https://ocw.mit.edu/courses/6-0001-introduction-to-computer-science-and-programming-in-python-fall-2016/resources/lecture-10-understanding-program-efficiency-part-1/"
+      ],
+      "review_status": "a_verifier",
+      "review_flags": []
+    },
+    {
+      "id": "CMP-18-016-01",
+      "notion_id": "N18_016",
+      "legacy_notion_key": "18:16",
+      "theme": "Arbres binaires en C",
+      "notion": "Big O des arbres — parcours, hauteur et mémoire",
+      "question_type": "fondement",
+      "difficulty_internal": 1,
+      "answer_mode": "single",
+      "prompt": "Quel est le temps serré d'un parcours infixe complet de n nœuds avec une visite de coût constant ? (Une seule réponse correcte.)",
+      "options": [
+        {
+          "id": "A",
+          "text": "Θ(n)"
+        },
+        {
+          "id": "B",
+          "text": "Θ(1)"
+        },
+        {
+          "id": "C",
+          "text": "Θ(n²)"
+        },
+        {
+          "id": "D",
+          "text": "Θ(log n)"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation": "Chaque nœud est visité une fois.",
+      "source_urls": [
+        "https://revision-hbtn.soleiljaune.be/#cours/arbres-binaires-en-c/17-big-o-des-arbres-parcours-hauteur-et-memoire",
+        "https://ocw.mit.edu/courses/6-100l-introduction-to-cs-and-programming-using-python-fall-2022/pages/lecture-22-big-oh-and-theta/",
+        "https://ocw.mit.edu/courses/6-0001-introduction-to-computer-science-and-programming-in-python-fall-2016/resources/lecture-10-understanding-program-efficiency-part-1/"
+      ],
+      "review_status": "a_verifier",
+      "review_flags": []
+    },
+    {
+      "id": "CMP-18-016-02",
+      "notion_id": "N18_016",
+      "legacy_notion_key": "18:16",
+      "theme": "Arbres binaires en C",
+      "notion": "Big O des arbres — parcours, hauteur et mémoire",
+      "question_type": "fondement",
+      "difficulty_internal": 1,
+      "answer_mode": "multiple",
+      "prompt": "Quelles affirmations décrivent la mémoire auxiliaire des parcours classiques, hors entrée et sortie ? (Plusieurs réponses correctes.)",
+      "options": [
+        {
+          "id": "A",
+          "text": "DFS récursif toujours O(1)"
+        },
+        {
+          "id": "B",
+          "text": "BFS toujours O(log n)"
+        },
+        {
+          "id": "C",
+          "text": "DFS récursif : O(h+1)"
+        },
+        {
+          "id": "D",
+          "text": "BFS avec une vraie file : O(w)"
+        }
+      ],
+      "correct_option_ids": [
+        "C",
+        "D"
+      ],
+      "explanation": "Les appels actifs suivent un chemin. La file contient au plus une quantité proportionnelle à la largeur maximale.",
+      "source_urls": [
+        "https://revision-hbtn.soleiljaune.be/#cours/arbres-binaires-en-c/17-big-o-des-arbres-parcours-hauteur-et-memoire",
+        "https://ocw.mit.edu/courses/6-100l-introduction-to-cs-and-programming-using-python-fall-2022/pages/lecture-22-big-oh-and-theta/",
+        "https://ocw.mit.edu/courses/6-0001-introduction-to-computer-science-and-programming-in-python-fall-2016/resources/lecture-10-understanding-program-efficiency-part-1/"
+      ],
+      "review_status": "a_verifier",
+      "review_flags": []
+    },
+    {
+      "id": "CMP-18-017-01",
+      "notion_id": "N18_017",
+      "legacy_notion_key": "18:17",
+      "theme": "Arbres binaires en C",
+      "notion": "Facteur d'équilibre et vérification efficace",
+      "question_type": "fondement",
+      "difficulty_internal": 1,
+      "answer_mode": "single",
+      "prompt": "Hauteur gauche 0 et hauteur droite 2 : quel est le facteur d'équilibre gauche moins droite ? (Une seule réponse correcte.)",
+      "options": [
+        {
+          "id": "A",
+          "text": "0"
+        },
+        {
+          "id": "B",
+          "text": "1"
+        },
+        {
+          "id": "C",
+          "text": "2"
+        },
+        {
+          "id": "D",
+          "text": "-2"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation": "0 - 2 = -2, hors de l'intervalle [-1,1].",
+      "source_urls": [
+        "https://revision-hbtn.soleiljaune.be/#cours/arbres-binaires-en-c/18-facteur-d-equilibre-et-verification-efficace",
+        "https://ocw.mit.edu/courses/6-100l-introduction-to-cs-and-programming-using-python-fall-2022/pages/lecture-22-big-oh-and-theta/",
+        "https://ocw.mit.edu/courses/6-0001-introduction-to-computer-science-and-programming-in-python-fall-2016/resources/lecture-10-understanding-program-efficiency-part-1/"
+      ],
+      "review_status": "a_verifier",
+      "review_flags": []
+    },
+    {
+      "id": "CMP-18-017-02",
+      "notion_id": "N18_017",
+      "legacy_notion_key": "18:17",
+      "theme": "Arbres binaires en C",
+      "notion": "Facteur d'équilibre et vérification efficace",
+      "question_type": "fondement",
+      "difficulty_internal": 1,
+      "answer_mode": "multiple",
+      "prompt": "Quelles conditions caractérisent l'équilibre en hauteur selon le cours ? (Plusieurs réponses correctes.)",
+      "options": [
+        {
+          "id": "A",
+          "text": "Toutes les feuilles ont nécessairement la même profondeur"
+        },
+        {
+          "id": "B",
+          "text": "Chaque nœud a un facteur compris entre -1 et 1"
+        },
+        {
+          "id": "C",
+          "text": "Les deux sous-arbres de chaque nœud satisfont aussi le critère"
+        },
+        {
+          "id": "D",
+          "text": "La racine seule satisfait le critère"
+        }
+      ],
+      "correct_option_ids": [
+        "B",
+        "C"
+      ],
+      "explanation": "C'est le critère local appliqué partout. Il faut vérifier récursivement la propriété.",
+      "source_urls": [
+        "https://revision-hbtn.soleiljaune.be/#cours/arbres-binaires-en-c/18-facteur-d-equilibre-et-verification-efficace",
+        "https://ocw.mit.edu/courses/6-100l-introduction-to-cs-and-programming-using-python-fall-2022/pages/lecture-22-big-oh-and-theta/",
+        "https://ocw.mit.edu/courses/6-0001-introduction-to-computer-science-and-programming-in-python-fall-2016/resources/lecture-10-understanding-program-efficiency-part-1/"
+      ],
+      "review_status": "a_verifier",
+      "review_flags": []
+    },
+    {
+      "id": "CMP-14-020-01",
+      "notion_id": "N14_020",
+      "legacy_notion_key": "14:20",
+      "theme": "Qualité et méthode en C",
+      "notion": "Pensée computationnelle — les quatre piliers",
+      "question_type": "fondement",
+      "difficulty_internal": 1,
+      "answer_mode": "multiple",
+      "prompt": "Quels sont les quatre piliers du modèle pédagogique de pensée computationnelle présenté ? (Plusieurs réponses correctes.)",
+      "options": [
+        {
+          "id": "A",
+          "text": "Reconnaissance de motifs"
+        },
+        {
+          "id": "B",
+          "text": "Abstraction"
+        },
+        {
+          "id": "C",
+          "text": "Conception d'algorithmes"
+        },
+        {
+          "id": "D",
+          "text": "Compilation obligatoire"
+        },
+        {
+          "id": "E",
+          "text": "Décomposition"
+        }
+      ],
+      "correct_option_ids": [
+        "A",
+        "B",
+        "C",
+        "E"
+      ],
+      "explanation": "Repérer les régularités. Modéliser les éléments pertinents. Préciser une procédure. Découper le problème.",
+      "source_urls": [
+        "https://revision-hbtn.soleiljaune.be/#cours/qualite-et-methode-en-c/21-pensee-computationnelle-les-quatre-piliers",
+        "https://openstax.org/books/introduction-computer-science/pages/2-1-computational-thinking",
+        "https://ucla-data-science-center.github.io/intro-computational-thinking/instructor/intro.html"
+      ],
+      "review_status": "a_verifier",
+      "review_flags": []
+    },
+    {
+      "id": "CMP-14-020-02",
+      "notion_id": "N14_020",
+      "legacy_notion_key": "14:20",
+      "theme": "Qualité et méthode en C",
+      "notion": "Pensée computationnelle — les quatre piliers",
+      "question_type": "fondement",
+      "difficulty_internal": 1,
+      "answer_mode": "single",
+      "prompt": "Faut-il nécessairement écrire du code pour exercer la pensée computationnelle ? (Une seule réponse correcte.)",
+      "options": [
+        {
+          "id": "A",
+          "text": "Oui, sinon aucun problème n'est décomposé"
+        },
+        {
+          "id": "B",
+          "text": "Oui, les motifs n'existent que dans le code"
+        },
+        {
+          "id": "C",
+          "text": "Non, un raisonnement ou un pseudocode peut suffire"
+        },
+        {
+          "id": "D",
+          "text": "Oui, un compilateur est obligatoire"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation": "La démarche est indépendante du langage de programmation.",
+      "source_urls": [
+        "https://revision-hbtn.soleiljaune.be/#cours/qualite-et-methode-en-c/21-pensee-computationnelle-les-quatre-piliers",
+        "https://openstax.org/books/introduction-computer-science/pages/2-1-computational-thinking",
+        "https://ucla-data-science-center.github.io/intro-computational-thinking/instructor/intro.html"
+      ],
+      "review_status": "a_verifier",
+      "review_flags": []
+    },
+    {
+      "id": "CMP-14-021-01",
+      "notion_id": "N14_021",
+      "legacy_notion_key": "14:21",
+      "theme": "Qualité et méthode en C",
+      "notion": "Décomposition — découper un problème",
+      "question_type": "fondement",
+      "difficulty_internal": 1,
+      "answer_mode": "single",
+      "prompt": "Séparer un calculateur de notes en saisie, validation, calcul et affichage illustre principalement quel pilier ? (Une seule réponse correcte.)",
+      "options": [
+        {
+          "id": "A",
+          "text": "Reconnaissance de motifs"
+        },
+        {
+          "id": "B",
+          "text": "Conception d'algorithmes"
+        },
+        {
+          "id": "C",
+          "text": "Décomposition"
+        },
+        {
+          "id": "D",
+          "text": "Abstraction"
+        }
+      ],
+      "correct_option_ids": [
+        "C"
+      ],
+      "explanation": "On distingue des sous-problèmes et responsabilités.",
+      "source_urls": [
+        "https://revision-hbtn.soleiljaune.be/#cours/qualite-et-methode-en-c/22-decomposition-decouper-un-probleme",
+        "https://openstax.org/books/introduction-computer-science/pages/2-1-computational-thinking",
+        "https://ucla-data-science-center.github.io/intro-computational-thinking/instructor/intro.html"
+      ],
+      "review_status": "a_verifier",
+      "review_flags": []
+    },
+    {
+      "id": "CMP-14-021-02",
+      "notion_id": "N14_021",
+      "legacy_notion_key": "14:21",
+      "theme": "Qualité et méthode en C",
+      "notion": "Décomposition — découper un problème",
+      "question_type": "fondement",
+      "difficulty_internal": 1,
+      "answer_mode": "multiple",
+      "prompt": "Quels objectifs sont propres à une décomposition utile ? (Plusieurs réponses correctes.)",
+      "options": [
+        {
+          "id": "A",
+          "text": "Supprimer toutes les contraintes d'entrée"
+        },
+        {
+          "id": "B",
+          "text": "Définir des sous-problèmes cohérents"
+        },
+        {
+          "id": "C",
+          "text": "Clarifier les responsabilités et dépendances"
+        },
+        {
+          "id": "D",
+          "text": "Créer une fonction pour chaque ligne sans exception"
+        }
+      ],
+      "correct_option_ids": [
+        "B",
+        "C"
+      ],
+      "explanation": "Chaque partie a un objectif identifiable. Cela facilite la résolution puis l'assemblage.",
+      "source_urls": [
+        "https://revision-hbtn.soleiljaune.be/#cours/qualite-et-methode-en-c/22-decomposition-decouper-un-probleme",
+        "https://openstax.org/books/introduction-computer-science/pages/2-1-computational-thinking",
+        "https://ucla-data-science-center.github.io/intro-computational-thinking/instructor/intro.html"
+      ],
+      "review_status": "a_verifier",
+      "review_flags": []
+    },
+    {
+      "id": "CMP-14-022-01",
+      "notion_id": "N14_022",
+      "legacy_notion_key": "14:22",
+      "theme": "Qualité et méthode en C",
+      "notion": "Reconnaissance de motifs — pattern recognition",
+      "question_type": "fondement",
+      "difficulty_internal": 1,
+      "answer_mode": "single",
+      "prompt": "Observer que chaque note doit être multipliée par son coefficient illustre principalement quel pilier ? (Une seule réponse correcte.)",
+      "options": [
+        {
+          "id": "A",
+          "text": "Compilation"
+        },
+        {
+          "id": "B",
+          "text": "Reconnaissance de motifs"
+        },
+        {
+          "id": "C",
+          "text": "Décomposition"
+        },
+        {
+          "id": "D",
+          "text": "Abstraction"
+        }
+      ],
+      "correct_option_ids": [
+        "B"
+      ],
+      "explanation": "La même transformation revient pour chaque paire.",
+      "source_urls": [
+        "https://revision-hbtn.soleiljaune.be/#cours/qualite-et-methode-en-c/23-reconnaissance-de-motifs-pattern-recognition",
+        "https://openstax.org/books/introduction-computer-science/pages/2-1-computational-thinking",
+        "https://ucla-data-science-center.github.io/intro-computational-thinking/instructor/intro.html"
+      ],
+      "review_status": "a_verifier",
+      "review_flags": []
+    },
+    {
+      "id": "CMP-14-022-02",
+      "notion_id": "N14_022",
+      "legacy_notion_key": "14:22",
+      "theme": "Qualité et méthode en C",
+      "notion": "Reconnaissance de motifs — pattern recognition",
+      "question_type": "fondement",
+      "difficulty_internal": 1,
+      "answer_mode": "single",
+      "prompt": "Avant de réutiliser une méthode trouvée grâce à un motif, que faut-il vérifier ? (Une seule réponse correcte.)",
+      "options": [
+        {
+          "id": "A",
+          "text": "Que ses hypothèses s'appliquent au nouveau cas"
+        },
+        {
+          "id": "B",
+          "text": "Que toutes les valeurs numériques sont identiques"
+        },
+        {
+          "id": "C",
+          "text": "Que l'ancien code est le plus long"
+        },
+        {
+          "id": "D",
+          "text": "Que les cas limites sont ignorés"
+        }
+      ],
+      "correct_option_ids": [
+        "A"
+      ],
+      "explanation": "Des ressemblances ne garantissent pas des conditions identiques.",
+      "source_urls": [
+        "https://revision-hbtn.soleiljaune.be/#cours/qualite-et-methode-en-c/23-reconnaissance-de-motifs-pattern-recognition",
+        "https://openstax.org/books/introduction-computer-science/pages/2-1-computational-thinking",
+        "https://ucla-data-science-center.github.io/intro-computational-thinking/instructor/intro.html"
+      ],
+      "review_status": "a_verifier",
+      "review_flags": []
+    },
+    {
+      "id": "CMP-14-023-01",
+      "notion_id": "N14_023",
+      "legacy_notion_key": "14:23",
+      "theme": "Qualité et méthode en C",
+      "notion": "Abstraction — retenir l'essentiel",
+      "question_type": "fondement",
+      "difficulty_internal": 1,
+      "answer_mode": "multiple",
+      "prompt": "Pour calculer seulement une moyenne pondérée de notes, quelles données sont nécessaires parmi les suivantes ? (Plusieurs réponses correctes.)",
+      "options": [
+        {
+          "id": "A",
+          "text": "Les notes"
+        },
+        {
+          "id": "B",
+          "text": "Les coefficients"
+        },
+        {
+          "id": "C",
+          "text": "La couleur du cahier"
+        },
+        {
+          "id": "D",
+          "text": "Le nom de l'élève"
+        }
+      ],
+      "correct_option_ids": [
+        "A",
+        "B"
+      ],
+      "explanation": "Elles participent au numérateur. Ils pondèrent les notes et déterminent le dénominateur.",
+      "source_urls": [
+        "https://revision-hbtn.soleiljaune.be/#cours/qualite-et-methode-en-c/24-abstraction-retenir-l-essentiel",
+        "https://openstax.org/books/introduction-computer-science/pages/2-1-computational-thinking",
+        "https://ucla-data-science-center.github.io/intro-computational-thinking/instructor/intro.html"
+      ],
+      "review_status": "a_verifier",
+      "review_flags": []
+    },
+    {
+      "id": "CMP-14-023-02",
+      "notion_id": "N14_023",
+      "legacy_notion_key": "14:23",
+      "theme": "Qualité et méthode en C",
+      "notion": "Abstraction — retenir l'essentiel",
+      "question_type": "fondement",
+      "difficulty_internal": 1,
+      "answer_mode": "single",
+      "prompt": "Quel risque présente une abstraction qui omet la contrainte de dénominateur non nul ? (Une seule réponse correcte.)",
+      "options": [
+        {
+          "id": "A",
+          "text": "Elle garantit un algorithme correct"
+        },
+        {
+          "id": "B",
+          "text": "Elle transforme automatiquement le calcul en tri"
+        },
+        {
+          "id": "C",
+          "text": "Elle rend les coefficients inutiles"
+        },
+        {
+          "id": "D",
+          "text": "Le modèle peut conduire à une division invalide"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation": "Une contrainte essentielle a été supprimée.",
+      "source_urls": [
+        "https://revision-hbtn.soleiljaune.be/#cours/qualite-et-methode-en-c/24-abstraction-retenir-l-essentiel",
+        "https://openstax.org/books/introduction-computer-science/pages/2-1-computational-thinking",
+        "https://ucla-data-science-center.github.io/intro-computational-thinking/instructor/intro.html"
+      ],
+      "review_status": "a_verifier",
+      "review_flags": []
+    },
+    {
+      "id": "CMP-14-024-01",
+      "notion_id": "N14_024",
+      "legacy_notion_key": "14:24",
+      "theme": "Qualité et méthode en C",
+      "notion": "Conception d'algorithmes — algorithm design",
+      "question_type": "fondement",
+      "difficulty_internal": 1,
+      "answer_mode": "single",
+      "prompt": "Quel pilier consiste principalement à préciser une suite d'étapes, des conditions et un arrêt ? (Une seule réponse correcte.)",
+      "options": [
+        {
+          "id": "A",
+          "text": "Reconnaissance de motifs"
+        },
+        {
+          "id": "B",
+          "text": "Abstraction"
+        },
+        {
+          "id": "C",
+          "text": "Décomposition"
+        },
+        {
+          "id": "D",
+          "text": "Conception d'algorithmes"
+        }
+      ],
+      "correct_option_ids": [
+        "D"
+      ],
+      "explanation": "Il s'agit de formaliser une procédure exécutable.",
+      "source_urls": [
+        "https://revision-hbtn.soleiljaune.be/#cours/qualite-et-methode-en-c/25-conception-d-algorithmes-algorithm-design",
+        "https://openstax.org/books/introduction-computer-science/pages/2-1-computational-thinking",
+        "https://ucla-data-science-center.github.io/intro-computational-thinking/instructor/intro.html"
+      ],
+      "review_status": "a_verifier",
+      "review_flags": []
+    },
+    {
+      "id": "CMP-14-024-02",
+      "notion_id": "N14_024",
+      "legacy_notion_key": "14:24",
+      "theme": "Qualité et méthode en C",
+      "notion": "Conception d'algorithmes — algorithm design",
+      "question_type": "fondement",
+      "difficulty_internal": 1,
+      "answer_mode": "multiple",
+      "prompt": "Pour une moyenne pondérée avec coefficients non négatifs et entrées déjà validées, quelles étapes sont nécessaires au calcul général ? (Plusieurs réponses correctes.)",
+      "options": [
+        {
+          "id": "A",
+          "text": "Vérifier que la somme des coefficients est positive avant division"
+        },
+        {
+          "id": "B",
+          "text": "Trier obligatoirement les notes"
+        },
+        {
+          "id": "C",
+          "text": "Accumuler les produits note × coefficient"
+        },
+        {
+          "id": "D",
+          "text": "Accumuler les coefficients"
+        }
+      ],
+      "correct_option_ids": [
+        "A",
+        "C",
+        "D"
+      ],
+      "explanation": "Cela écarte un dénominateur nul. Ils constituent le numérateur. Ils constituent le dénominateur.",
+      "source_urls": [
+        "https://revision-hbtn.soleiljaune.be/#cours/qualite-et-methode-en-c/25-conception-d-algorithmes-algorithm-design",
+        "https://openstax.org/books/introduction-computer-science/pages/2-1-computational-thinking",
+        "https://ucla-data-science-center.github.io/intro-computational-thinking/instructor/intro.html"
+      ],
+      "review_status": "a_verifier",
+      "review_flags": []
+    }
+  ]
+}

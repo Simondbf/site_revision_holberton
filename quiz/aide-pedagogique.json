@@ -502,6 +502,628 @@
         "D": "Les types et le nombre d’arguments doivent respecter le format.",
         "E": "free(ap) ne remplace pas va_end."
       }
+    },
+    "ARB-18-000-01": {
+      "prompt": "Quel nœud n'a pas de parent dans un arbre non vide ? (Une seule réponse correcte.)",
+      "feedback": {
+        "A": "Une feuille peut avoir un parent.",
+        "B": "Un nœud interne peut avoir un parent.",
+        "C": "La profondeur maximale ne caractérise pas la racine.",
+        "D": "La racine n’a aucun parent."
+      }
+    },
+    "ARB-18-000-02": {
+      "prompt": "Quels nombres d'enfants sont autorisés pour un nœud d'un arbre binaire ? (Plusieurs réponses correctes.)",
+      "feedback": {
+        "A": "Les liens gauche et droit peuvent être occupés.",
+        "B": "Un nœud binaire a au plus deux enfants.",
+        "C": "Une feuille possède zéro enfant.",
+        "D": "Un seul enfant est permis."
+      }
+    },
+    "ARB-18-001-01": {
+      "prompt": "Que signifie root == NULL dans une représentation classique ? (Une seule réponse correcte.)",
+      "feedback": {
+        "A": "Une feuille existante a une adresse non nulle.",
+        "B": "Un pointeur NULL ne désigne aucun nœud.",
+        "C": "Aucune racine n'est accessible.",
+        "D": "Une clé 0 n'implique pas un pointeur NULL."
+      }
+    },
+    "ARB-18-001-02": {
+      "prompt": "Après malloc(sizeof *p) réussi pour un nœud, quelles actions sont nécessaires avant de lire les champs ? (Plusieurs réponses correctes.)",
+      "feedback": {
+        "A": "NULL représente un enfant absent sans allocation.",
+        "B": "malloc ne fixe pas la valeur.",
+        "C": "Les liens ne sont pas initialisés par malloc.",
+        "D": "Cela termine la durée de vie du bloc."
+      }
+    },
+    "ARB-18-002-01": {
+      "prompt": "Avec la hauteur comptée en arêtes, quelle est la hauteur d'une feuille ? (Une seule réponse correcte.)",
+      "feedback": {
+        "A": "La profondeur mesure le chemin depuis la racine.",
+        "B": "Le chemin descendant ne contient aucune arête.",
+        "C": "Ce serait une convention en nombre de nœuds.",
+        "D": "Dans cette convention, -1 est la hauteur de l'arbre vide."
+      }
+    },
+    "ARB-18-002-02": {
+      "prompt": "Une racine 8 a un enfant 3, qui a un enfant 1. Avec la profondeur en arêtes, quelle est celle de 1 ? (Une seule réponse correcte.)",
+      "feedback": {
+        "A": "Il y a deux liens depuis la racine.",
+        "B": "Les arêtes sont 8→3 puis 3→1.",
+        "C": "Trois est le nombre de nœuds du chemin.",
+        "D": "Seule la racine a profondeur zéro."
+      }
+    },
+    "ARB-18-003-01": {
+      "prompt": "Un arbre binaire non vide possède 12 nœuds. Combien d'arêtes possède-t-il ? (Une seule réponse correcte.)",
+      "feedback": {
+        "A": "La racine n'a pas d'arête entrante.",
+        "B": "Il n'y a qu'une arête entrante par nœud non racine.",
+        "C": "Chaque nœud sauf la racine possède un parent, donc 12−1.",
+        "D": "Deux liens possibles par nœud ne signifient pas deux arêtes réelles."
+      }
+    },
+    "ARB-18-003-02": {
+      "prompt": "Quelle expression compte les nœuds d'un arbre non vide à partir des tailles g et d de ses deux sous-arbres ? (Une seule réponse correcte.)",
+      "feedback": {
+        "A": "Le nœud courant s'ajoute aux deux sous-arbres disjoints.",
+        "B": "Cette formule ne compte pas les deux sous-arbres.",
+        "C": "Un sous-arbre vide ferait perdre les autres nœuds.",
+        "D": "La racine serait oubliée."
+      }
+    },
+    "ARB-18-004-01": {
+      "prompt": "Quel critère définit un arbre binaire strict (full) ? (Une seule réponse correcte.)",
+      "feedback": {
+        "A": "Ce seul critère ne suffit pas à définir full.",
+        "B": "Le type strict décrit la forme, pas les clés.",
+        "C": "Cela définit une chaîne dégénérée.",
+        "D": "Aucun nœud n'a exactement un enfant."
+      }
+    },
+    "ARB-18-004-02": {
+      "prompt": "Quelles propriétés possède nécessairement un arbre binaire parfait non vide, selon les définitions du cours ? (Plusieurs réponses correctes.)",
+      "feedback": {
+        "A": "C'est une propriété de la perfection.",
+        "B": "La forme parfaite n'impose pas l'ordre des clés.",
+        "C": "Chaque nœud interne a deux enfants.",
+        "D": "Chaque niveau est entièrement rempli."
+      }
+    },
+    "ARB-18-005-01": {
+      "prompt": "Quelle est la complexité temporelle asymptotique serrée (Theta) du pire cas de recherche dans un BST de n nœuds, non nécessairement équilibré ? (Une seule réponse correcte.)",
+      "feedback": {
+        "A": "Une chaîne de n nœuds peut imposer n comparaisons.",
+        "B": "La borne serrée est linéaire : une recherche suit un seul chemin sans revisiter les nœuds.",
+        "C": "Le chemin peut traverser tous les nœuds.",
+        "D": "Cela suppose une hauteur logarithmique."
+      }
+    },
+    "ARB-18-005-02": {
+      "prompt": "Quelles affirmations concernent un parcours complet de tous les nœuds ? (Plusieurs réponses correctes.)",
+      "feedback": {
+        "A": "Le parcours complet traite aussi les nœuds internes.",
+        "B": "Chaque nœud est visité une fois.",
+        "C": "La hauteur peut être n−1.",
+        "D": "Même équilibré, il doit visiter tous les nœuds."
+      }
+    },
+    "ARB-18-006-01": {
+      "prompt": "Quel ordre local définit le parcours préfixe ? (Une seule réponse correcte.)",
+      "feedback": {
+        "A": "Ce n'est pas le préfixe défini ici.",
+        "B": "C'est l'infixe.",
+        "C": "Le traitement du nœud précède les appels.",
+        "D": "C'est le postfixe."
+      }
+    },
+    "ARB-18-006-02": {
+      "prompt": "Dans une fonction récursive préfixe, où placer l'affichage du nœud courant après le test NULL ? (Une seule réponse correcte.)",
+      "feedback": {
+        "A": "Cela donnerait le postfixe.",
+        "B": "Cela donnerait l'infixe.",
+        "C": "La racine doit être visitée avant ses descendants.",
+        "D": "Un appel sur NULL risquerait un déréférencement invalide."
+      }
+    },
+    "ARB-18-007-01": {
+      "prompt": "Dans quel cas l'infixe donne-t-il nécessairement des clés strictement croissantes ? (Une seule réponse correcte.)",
+      "feedback": {
+        "A": "La structure binaire seule n'impose pas d'ordre.",
+        "B": "Toutes les clés gauches sont plus petites et les droites plus grandes.",
+        "C": "La complétude concerne seulement la forme.",
+        "D": "Le nombre d'enfants ne contraint pas les valeurs."
+      }
+    },
+    "ARB-18-007-02": {
+      "prompt": "Quel ordre local caractérise l'infixe ? (Une seule réponse correcte.)",
+      "feedback": {
+        "A": "C'est le postfixe.",
+        "B": "On visite le nœud entre les deux sous-arbres.",
+        "C": "Le nœud serait traité trop tôt.",
+        "D": "C'est le préfixe."
+      }
+    },
+    "ARB-18-008-01": {
+      "prompt": "Quel nœud est visité en dernier par un parcours postfixe d'un arbre non vide ? (Une seule réponse correcte.)",
+      "feedback": {
+        "A": "Le traitement de la racine suit celui de ses deux sous-arbres.",
+        "B": "Le postfixe ne garantit pas un ordre de valeurs.",
+        "C": "Sa profondeur ne fixe pas la dernière visite.",
+        "D": "Elle est visitée avant ses ancêtres."
+      }
+    },
+    "ARB-18-008-02": {
+      "prompt": "Pourquoi le postfixe convient-il pour détruire un arbre alloué dynamiquement ? (Une seule réponse correcte.)",
+      "feedback": {
+        "A": "Chaque bloc propriétaire doit être libéré.",
+        "B": "free ne modifie pas les variables alias.",
+        "C": "Les liens du parent restent accessibles durant les appels descendants.",
+        "D": "Aucun tri d'adresses n'est nécessaire."
+      }
+    },
+    "ARB-18-009-01": {
+      "prompt": "Quelle structure auxiliaire correspond au parcours en largeur classique ? (Une seule réponse correcte.)",
+      "feedback": {
+        "A": "Un compteur ne conserve pas les nœuds en attente.",
+        "B": "Il ne mémorise pas tous les nœuds à visiter.",
+        "C": "Une pile conduit naturellement à un parcours en profondeur.",
+        "D": "Elle traite d'abord les nœuds arrivés au niveau courant."
+      }
+    },
+    "ARB-18-009-02": {
+      "prompt": "Dans le BFS, après avoir retiré un nœud de la file, quelles opérations sont appropriées ? (Plusieurs réponses correctes.)",
+      "feedback": {
+        "A": "Cela pourrait répéter indéfiniment les mêmes nœuds.",
+        "B": "Le nœud doit être traité.",
+        "C": "L'enfant est en attente du niveau suivant.",
+        "D": "Il suit le gauche dans la file."
+      }
+    },
+    "ARB-18-010-01": {
+      "prompt": "Un BST sans doublons a racine 8, enfant gauche 3 et enfant droit de 3 égal à 9. Est-il valide ? (Une seule réponse correcte.)",
+      "feedback": {
+        "A": "Un BST permet un seul enfant.",
+        "B": "La comparaison locale ne suffit pas.",
+        "C": "Cela ne vérifie que la forme binaire.",
+        "D": "Toute clé de cette branche doit être inférieure à 8."
+      }
+    },
+    "ARB-18-010-02": {
+      "prompt": "Quelles conditions caractérisent l'invariant d'un BST sans doublons ? (Plusieurs réponses correctes.)",
+      "feedback": {
+        "A": "L'invariant porte sur tous les descendants gauches.",
+        "B": "L'invariant porte sur tous les descendants droits.",
+        "C": "L'ordre doit être valable à chaque nœud.",
+        "D": "L'ordre ne nécessite pas une forme parfaite."
+      }
+    },
+    "ARB-18-011-01": {
+      "prompt": "Dans un BST, si la clé recherchée est inférieure à la clé du nœud courant, où poursuivre ? (Une seule réponse correcte.)",
+      "feedback": {
+        "A": "Les clés droites sont supérieures.",
+        "B": "Seule cette branche peut contenir la clé cherchée.",
+        "C": "L'invariant permet d'écarter la droite.",
+        "D": "Le parent n'est pas nécessaire pour cette recherche depuis la racine."
+      }
+    },
+    "ARB-18-011-02": {
+      "prompt": "Comment obtenir le minimum d'un BST non vide ? (Une seule réponse correcte.)",
+      "feedback": {
+        "A": "Cela donne le maximum.",
+        "B": "Un sous-arbre gauche peut contenir une clé inférieure.",
+        "C": "Les feuilles ne sont pas toutes minimales.",
+        "D": "Aucune clé plus petite ne reste à gauche."
+      }
+    },
+    "ARB-18-012-01": {
+      "prompt": "Dans l'insertion BST du cours, que faire si malloc échoue ? (Une seule réponse correcte.)",
+      "feedback": {
+        "A": "Il faut signaler l'échec.",
+        "B": "Un retour NULL ne désigne aucun objet.",
+        "C": "Le parent appartient toujours à l'arbre.",
+        "D": "Aucun lien n'a été modifié avant le succès."
+      }
+    },
+    "ARB-18-012-02": {
+      "prompt": "Quelles affirmations sont exactes pour l'insertion à un lien NULL dans le BST du cours ? (Plusieurs réponses correctes.)",
+      "feedback": {
+        "A": "La convention choisie refuse les doublons.",
+        "B": "Un BST ordinaire n'effectue pas de rotation automatique.",
+        "C": "Les comparaisons choisissent gauche ou droite.",
+        "D": "Une insertion ordinaire crée une feuille."
+      }
+    },
+    "ARB-18-013-01": {
+      "prompt": "Pour supprimer un nœud BST ayant exactement un enfant, que doit devenir son lien entrant ? (Une seule réponse correcte.)",
+      "feedback": {
+        "A": "Le lien deviendrait pendant.",
+        "B": "Cela risquerait un cycle et violerait l'ordre.",
+        "C": "Cela perdrait le sous-arbre survivant.",
+        "D": "On reconnecte l'enfant avant de perdre l'accès à la victime."
+      }
+    },
+    "ARB-18-013-02": {
+      "prompt": "Quels choix garantissent de conserver l'ordre d'un BST sans doublons lors du remplacement de la clé d'un nœud à deux enfants puis de la suppression du remplaçant à sa position initiale ? (Plusieurs réponses correctes.)",
+      "feedback": {
+        "A": "Une clé non minimale peut violer la borne du côté droit.",
+        "B": "C'est le successeur infixe.",
+        "C": "C'est le prédécesseur infixe.",
+        "D": "Une clé non maximale peut violer la borne du côté gauche."
+      }
+    },
+    "ARB-18-014-01": {
+      "prompt": "Après destroy(root) qui libère tous les nœuds dynamiques, que faut-il faire avec la variable propriétaire root pour représenter l'arbre vide ? (Une seule réponse correcte.)",
+      "feedback": {
+        "A": "Les autres pointeurs ne sont pas modifiés automatiquement.",
+        "B": "Elle ne doit plus désigner la mémoire libérée.",
+        "C": "Ce serait un accès après libération.",
+        "D": "Cela libérerait deux fois le même bloc."
+      }
+    },
+    "ARB-18-014-02": {
+      "prompt": "Quelles précautions s'appliquent à une destruction récursive postfixe ? (Plusieurs réponses correctes.)",
+      "feedback": {
+        "A": "Un sous-arbre absent ne doit pas être déréférencé.",
+        "B": "Évite fuite et double libération.",
+        "C": "free ne s'applique pas aux objets automatiques.",
+        "D": "Lire un membre après free est invalide."
+      }
+    },
+    "ARB-18-006-03": {
+      "prompt": "Arbre de racine 8 : 8 a pour enfant gauche 3 ; 8 a pour enfant droit 10 ; 3 a pour enfant gauche 1 ; 3 a pour enfant droit 6. Tous les autres liens sont NULL. Quel est l'ordre du parcours préfixe ? (Une seule réponse correcte.)",
+      "feedback": {
+        "A": "Cet ordre correspond au parcours infixe, et non au parcours demandé.",
+        "B": "Cet ordre correspond au parcours postfixe, et non au parcours demandé.",
+        "C": "Cet ordre correspond au parcours en largeur, et non au parcours demandé.",
+        "D": "Cet ordre correspond au parcours préfixe de cet arbre : 8, 3, 1, 6, 10."
+      }
+    },
+    "ARB-18-007-03": {
+      "prompt": "Arbre de racine 8 : 8 a pour enfant gauche 3 ; 8 a pour enfant droit 10 ; 3 a pour enfant gauche 1 ; 3 a pour enfant droit 6. Tous les autres liens sont NULL. Quel est l'ordre du parcours infixe ? (Une seule réponse correcte.)",
+      "feedback": {
+        "A": "Cet ordre correspond au parcours postfixe, et non au parcours demandé.",
+        "B": "Cet ordre correspond au parcours en largeur, et non au parcours demandé.",
+        "C": "Cet ordre correspond au parcours préfixe, et non au parcours demandé.",
+        "D": "Cet ordre correspond au parcours infixe de cet arbre : 1, 3, 6, 8, 10."
+      }
+    },
+    "ARB-18-008-03": {
+      "prompt": "Arbre de racine 8 : 8 a pour enfant gauche 3 ; 8 a pour enfant droit 10 ; 3 a pour enfant gauche 1 ; 3 a pour enfant droit 6. Tous les autres liens sont NULL. Quel est l'ordre du parcours postfixe ? (Une seule réponse correcte.)",
+      "feedback": {
+        "A": "Cet ordre correspond au parcours en largeur, et non au parcours demandé.",
+        "B": "Cet ordre correspond au parcours préfixe, et non au parcours demandé.",
+        "C": "Cet ordre correspond au parcours infixe, et non au parcours demandé.",
+        "D": "Cet ordre correspond au parcours postfixe de cet arbre : 1, 6, 3, 10, 8."
+      }
+    },
+    "ARB-18-009-03": {
+      "prompt": "Arbre de racine 8 : 8 a pour enfant gauche 3 ; 8 a pour enfant droit 10 ; 3 a pour enfant gauche 1 ; 3 a pour enfant droit 6. Tous les autres liens sont NULL. Quel est l'ordre du parcours en largeur ? (Une seule réponse correcte.)",
+      "feedback": {
+        "A": "Cet ordre correspond au parcours préfixe, et non au parcours demandé.",
+        "B": "Cet ordre correspond au parcours infixe, et non au parcours demandé.",
+        "C": "Cet ordre correspond au parcours postfixe, et non au parcours demandé.",
+        "D": "Cet ordre correspond au parcours en largeur de cet arbre : 8, 3, 10, 1, 6."
+      }
+    },
+    "ARB-18-006-04": {
+      "prompt": "Arbre de racine 7 : 7 a pour enfant gauche 2 ; 7 a pour enfant droit 12 ; 2 a pour enfant droit 5 ; 12 a pour enfant gauche 9. Tous les autres liens sont NULL. Quel est l'ordre du parcours préfixe ? (Une seule réponse correcte.)",
+      "feedback": {
+        "A": "Cet ordre correspond au parcours postfixe, et non au parcours demandé.",
+        "B": "Cet ordre correspond au parcours en largeur, et non au parcours demandé.",
+        "C": "Cet ordre correspond au parcours préfixe de cet arbre : 7, 2, 5, 12, 9.",
+        "D": "Cet ordre correspond au parcours infixe, et non au parcours demandé."
+      }
+    },
+    "ARB-18-007-04": {
+      "prompt": "Arbre de racine 7 : 7 a pour enfant gauche 2 ; 7 a pour enfant droit 12 ; 2 a pour enfant droit 5 ; 12 a pour enfant gauche 9. Tous les autres liens sont NULL. Quel est l'ordre du parcours infixe ? (Une seule réponse correcte.)",
+      "feedback": {
+        "A": "Cet ordre correspond au parcours en largeur, et non au parcours demandé.",
+        "B": "Cet ordre correspond au parcours préfixe, et non au parcours demandé.",
+        "C": "Cet ordre correspond au parcours infixe de cet arbre : 2, 5, 7, 9, 12.",
+        "D": "Cet ordre correspond au parcours postfixe, et non au parcours demandé."
+      }
+    },
+    "ARB-18-008-04": {
+      "prompt": "Arbre de racine 7 : 7 a pour enfant gauche 2 ; 7 a pour enfant droit 12 ; 2 a pour enfant droit 5 ; 12 a pour enfant gauche 9. Tous les autres liens sont NULL. Quel est l'ordre du parcours postfixe ? (Une seule réponse correcte.)",
+      "feedback": {
+        "A": "Cet ordre correspond au parcours préfixe, et non au parcours demandé.",
+        "B": "Cet ordre correspond au parcours infixe, et non au parcours demandé.",
+        "C": "Cet ordre correspond au parcours postfixe de cet arbre : 5, 2, 9, 12, 7.",
+        "D": "Cet ordre correspond au parcours en largeur, et non au parcours demandé."
+      }
+    },
+    "ARB-18-009-04": {
+      "prompt": "Arbre de racine 7 : 7 a pour enfant gauche 2 ; 7 a pour enfant droit 12 ; 2 a pour enfant droit 5 ; 12 a pour enfant gauche 9. Tous les autres liens sont NULL. Quel est l'ordre du parcours en largeur ? (Une seule réponse correcte.)",
+      "feedback": {
+        "A": "Cet ordre correspond au parcours infixe, et non au parcours demandé.",
+        "B": "Cet ordre correspond au parcours postfixe, et non au parcours demandé.",
+        "C": "Cet ordre correspond au parcours en largeur de cet arbre : 7, 2, 12, 5, 9.",
+        "D": "Cet ordre correspond au parcours préfixe, et non au parcours demandé."
+      }
+    },
+    "ARB-18-006-05": {
+      "prompt": "Arbre de racine 9 : 9 a pour enfant gauche 4 ; 9 a pour enfant droit 11 ; 4 a pour enfant gauche 2 ; 4 a pour enfant droit 6. Tous les autres liens sont NULL. Quel est l'ordre du parcours préfixe ? (Une seule réponse correcte.)",
+      "feedback": {
+        "A": "Cet ordre correspond au parcours en largeur, et non au parcours demandé.",
+        "B": "Cet ordre correspond au parcours préfixe de cet arbre : 9, 4, 2, 6, 11.",
+        "C": "Cet ordre correspond au parcours infixe, et non au parcours demandé.",
+        "D": "Cet ordre correspond au parcours postfixe, et non au parcours demandé."
+      }
+    },
+    "ARB-18-007-05": {
+      "prompt": "Arbre de racine 9 : 9 a pour enfant gauche 4 ; 9 a pour enfant droit 11 ; 4 a pour enfant gauche 2 ; 4 a pour enfant droit 6. Tous les autres liens sont NULL. Quel est l'ordre du parcours infixe ? (Une seule réponse correcte.)",
+      "feedback": {
+        "A": "Cet ordre correspond au parcours préfixe, et non au parcours demandé.",
+        "B": "Cet ordre correspond au parcours infixe de cet arbre : 2, 4, 6, 9, 11.",
+        "C": "Cet ordre correspond au parcours postfixe, et non au parcours demandé.",
+        "D": "Cet ordre correspond au parcours en largeur, et non au parcours demandé."
+      }
+    },
+    "ARB-18-008-05": {
+      "prompt": "Arbre de racine 9 : 9 a pour enfant gauche 4 ; 9 a pour enfant droit 11 ; 4 a pour enfant gauche 2 ; 4 a pour enfant droit 6. Tous les autres liens sont NULL. Quel est l'ordre du parcours postfixe ? (Une seule réponse correcte.)",
+      "feedback": {
+        "A": "Cet ordre correspond au parcours infixe, et non au parcours demandé.",
+        "B": "Cet ordre correspond au parcours postfixe de cet arbre : 2, 6, 4, 11, 9.",
+        "C": "Cet ordre correspond au parcours en largeur, et non au parcours demandé.",
+        "D": "Cet ordre correspond au parcours préfixe, et non au parcours demandé."
+      }
+    },
+    "ARB-18-009-05": {
+      "prompt": "Arbre de racine 9 : 9 a pour enfant gauche 4 ; 9 a pour enfant droit 11 ; 4 a pour enfant gauche 2 ; 4 a pour enfant droit 6. Tous les autres liens sont NULL. Quel est l'ordre du parcours en largeur ? (Une seule réponse correcte.)",
+      "feedback": {
+        "A": "Cet ordre correspond au parcours postfixe, et non au parcours demandé.",
+        "B": "Cet ordre correspond au parcours en largeur de cet arbre : 9, 4, 11, 2, 6.",
+        "C": "Cet ordre correspond au parcours préfixe, et non au parcours demandé.",
+        "D": "Cet ordre correspond au parcours infixe, et non au parcours demandé."
+      }
+    },
+    "CMP-12-013-01": {
+      "prompt": "Si T(n) = 3n + 7, quelles bornes sont valides asymptotiquement ? (Plusieurs réponses correctes.)",
+      "feedback": {
+        "A": "C'est une borne supérieure valide mais non serrée.",
+        "B": "Le coût croît sans borne avec n.",
+        "C": "Une constante fois n suffit au-delà d'un seuil.",
+        "D": "La croissance est encadrée par deux multiples positifs de n."
+      }
+    },
+    "CMP-12-013-02": {
+      "prompt": "Que signifie Big O dans l'analyse asymptotique d'un coût non négatif ? (Une seule réponse correcte.)",
+      "feedback": {
+        "A": "Le scénario d'entrée est indépendant de la notation.",
+        "B": "Le coût est au plus un multiple constant de la fonction de référence.",
+        "C": "La notation décrit une croissance, pas un chronométrage.",
+        "D": "C'est le rôle de Omega."
+      }
+    },
+    "CMP-12-014-01": {
+      "prompt": "Combien de divisions entières par deux faut-il pour passer de 64 à 1 ? (Une seule réponse correcte.)",
+      "feedback": {
+        "A": "Le nombre de divisions est logarithmique.",
+        "B": "Après cinq divisions il reste 2.",
+        "C": "64 = 2^6 : six divisions.",
+        "D": "32 est la valeur après la première division."
+      }
+    },
+    "CMP-12-014-02": {
+      "prompt": "Quelle est la complexité temporelle serrée d'un accès direct à une case valide d'un tableau, dans le modèle usuel ? (Une seule réponse correcte.)",
+      "feedback": {
+        "A": "L'adresse est calculée sans parcourir le tableau.",
+        "B": "Aucune recherche séquentielle n'est requise.",
+        "C": "Il n'y a pas de réduction d'un espace de recherche.",
+        "D": "Il n'y a pas de double parcours."
+      }
+    },
+    "CMP-12-015-01": {
+      "prompt": "Deux boucles successives exécutent chacune n traitements constants. Quel est le coût serré ? (Une seule réponse correcte.)",
+      "feedback": {
+        "A": "Les coûts successifs s'additionnent.",
+        "B": "2n est une croissance linéaire.",
+        "C": "Le nombre d'opérations n'est pas logarithmique.",
+        "D": "Le nombre d'opérations dépend de n."
+      }
+    },
+    "CMP-12-015-02": {
+      "prompt": "Une boucle externe effectue n tours ; à chaque tour une boucle interne divise n par deux jusqu'à 1. Quelle est la complexité serrée pour n >= 2 ? (Une seule réponse correcte.)",
+      "feedback": {
+        "A": "La boucle interne n'effectue pas n tours.",
+        "B": "Chaque tour externe comporte un coût croissant.",
+        "C": "Il faut aussi compter les n tours externes.",
+        "D": "n fois un nombre logarithmique d'itérations."
+      }
+    },
+    "CMP-12-016-01": {
+      "prompt": "Dans une recherche linéaire s'arrêtant à la première occurrence, quels coûts serrés sont possibles pour le nombre de comparaisons ? (Plusieurs réponses correctes.)",
+      "feedback": {
+        "A": "Une clé absente impose de vérifier n cases.",
+        "B": "La première comparaison peut suffire.",
+        "C": "La recherche ne divise pas le tableau en deux.",
+        "D": "La première case contient la clé."
+      }
+    },
+    "CMP-12-016-02": {
+      "prompt": "Pour une clé garantie présente à une position uniforme parmi n cases, quelle est la moyenne des comparaisons d'une recherche linéaire ? (Une seule réponse correcte.)",
+      "feedback": {
+        "A": "C'est le coût minimal.",
+        "B": "La position uniforme n'implique pas une recherche dichotomique.",
+        "C": "Moyenne des entiers de 1 à n.",
+        "D": "C'est le coût maximal."
+      }
+    },
+    "CMP-12-017-01": {
+      "prompt": "Un parcours itératif d'un tableau de n entiers utilise uniquement un indice et un compteur. Quel est son espace auxiliaire serré, hors entrée et sortie ? (Une seule réponse correcte.)",
+      "feedback": {
+        "A": "Aucune pile ou structure logarithmique n'est nécessaire.",
+        "B": "Aucune allocation quadratique n'est effectuée.",
+        "C": "Le tableau est l'entrée, exclue du calcul.",
+        "D": "Le nombre de variables supplémentaires est constant."
+      }
+    },
+    "CMP-12-017-02": {
+      "prompt": "Quelles ressources comptent normalement dans l'espace auxiliaire ? (Plusieurs réponses correctes.)",
+      "feedback": {
+        "A": "C'est une mesure de temps, pas de mémoire.",
+        "B": "Ils occupent la pile d'exécution.",
+        "C": "Il s'agit de mémoire supplémentaire.",
+        "D": "L'entrée est exclue par la définition choisie."
+      }
+    },
+    "CMP-18-015-01": {
+      "prompt": "Dans un BST de n nœuds en chaîne, quel est le pire coût serré de recherche d'une clé ? (Une seule réponse correcte.)",
+      "feedback": {
+        "A": "La hauteur n'est pas logarithmique.",
+        "B": "Une recherche peut visiter tous les nœuds.",
+        "C": "Seule une recherche immédiatement réussie peut être constante.",
+        "D": "Un seul chemin est suivi."
+      }
+    },
+    "CMP-18-015-02": {
+      "prompt": "Dans un arbre binaire non ordonné, même parfaitement équilibré, quel est le pire coût serré d'une recherche de valeur sans index supplémentaire ? (Une seule réponse correcte.)",
+      "feedback": {
+        "A": "Il peut être nécessaire de visiter chaque nœud.",
+        "B": "La clé n'est pas forcément à la racine.",
+        "C": "Une visite unique par nœud suffit.",
+        "D": "L'ordre des clés ne permet pas de choisir une branche."
+      }
+    },
+    "CMP-18-015-03": {
+      "prompt": "Pour un BST non vide de hauteur h en arêtes, combien de nœuds au maximum une recherche ordinaire peut-elle visiter ? (Une seule réponse correcte.)",
+      "feedback": {
+        "A": "La recherche ne visite pas les deux branches.",
+        "B": "Cela concerne une largeur possible, pas la longueur du chemin.",
+        "C": "Un chemin maximal comporte h arêtes mais h+1 nœuds.",
+        "D": "La racine et les h descendants du chemin maximal."
+      }
+    },
+    "CMP-18-016-01": {
+      "prompt": "Quel est le temps serré d'un parcours infixe complet de n nœuds avec une visite de coût constant ? (Une seule réponse correcte.)",
+      "feedback": {
+        "A": "Chaque nœud est visité une fois.",
+        "B": "Le nombre de visites croît avec n.",
+        "C": "Un parcours standard ne revisite pas tous les nœuds à chaque visite.",
+        "D": "Même équilibré, l'arbre est entièrement parcouru."
+      }
+    },
+    "CMP-18-016-02": {
+      "prompt": "Quelles affirmations décrivent la mémoire auxiliaire des parcours classiques, hors entrée et sortie ? (Plusieurs réponses correctes.)",
+      "feedback": {
+        "A": "La pile peut croître avec la hauteur.",
+        "B": "Un arbre parfait peut avoir une largeur linéaire.",
+        "C": "Les appels actifs suivent un chemin.",
+        "D": "La file contient au plus une quantité proportionnelle à la largeur maximale."
+      }
+    },
+    "CMP-18-017-01": {
+      "prompt": "Hauteur gauche 0 et hauteur droite 2 : quel est le facteur d'équilibre gauche moins droite ? (Une seule réponse correcte.)",
+      "feedback": {
+        "A": "Les hauteurs sont différentes.",
+        "B": "La différence n'est pas de un.",
+        "C": "Cela inverse la convention de signe.",
+        "D": "0 - 2 = -2, hors de l'intervalle [-1,1]."
+      }
+    },
+    "CMP-18-017-02": {
+      "prompt": "Quelles conditions caractérisent l'équilibre en hauteur selon le cours ? (Plusieurs réponses correctes.)",
+      "feedback": {
+        "A": "L'équilibre en hauteur n'impose pas la perfection.",
+        "B": "C'est le critère local appliqué partout.",
+        "C": "Il faut vérifier récursivement la propriété.",
+        "D": "Cela ne garantit pas l'équilibre des descendants."
+      }
+    },
+    "CMP-14-020-01": {
+      "prompt": "Quels sont les quatre piliers du modèle pédagogique de pensée computationnelle présenté ? (Plusieurs réponses correctes.)",
+      "feedback": {
+        "A": "Repérer les régularités.",
+        "B": "Modéliser les éléments pertinents.",
+        "C": "Préciser une procédure.",
+        "D": "La démarche existe avant le codage.",
+        "E": "Découper le problème."
+      }
+    },
+    "CMP-14-020-02": {
+      "prompt": "Faut-il nécessairement écrire du code pour exercer la pensée computationnelle ? (Une seule réponse correcte.)",
+      "feedback": {
+        "A": "La décomposition est une activité de raisonnement.",
+        "B": "On observe aussi des motifs dans les données et situations.",
+        "C": "La démarche est indépendante du langage de programmation.",
+        "D": "Un modèle peut être conçu sur papier."
+      }
+    },
+    "CMP-14-021-01": {
+      "prompt": "Séparer un calculateur de notes en saisie, validation, calcul et affichage illustre principalement quel pilier ? (Une seule réponse correcte.)",
+      "feedback": {
+        "A": "Aucune régularité répétée n'est identifiée dans cet énoncé.",
+        "B": "Le découpage ne définit pas encore une procédure détaillée.",
+        "C": "On distingue des sous-problèmes et responsabilités.",
+        "D": "Ici on découpe les tâches plutôt que sélectionner les données."
+      }
+    },
+    "CMP-14-021-02": {
+      "prompt": "Quels objectifs sont propres à une décomposition utile ? (Plusieurs réponses correctes.)",
+      "feedback": {
+        "A": "Les contraintes restent nécessaires.",
+        "B": "Chaque partie a un objectif identifiable.",
+        "C": "Cela facilite la résolution puis l'assemblage.",
+        "D": "Ce découpage arbitraire ne garantit pas la cohérence."
+      }
+    },
+    "CMP-14-022-01": {
+      "prompt": "Observer que chaque note doit être multipliée par son coefficient illustre principalement quel pilier ? (Une seule réponse correcte.)",
+      "feedback": {
+        "A": "Aucun programme n'est compilé.",
+        "B": "La même transformation revient pour chaque paire.",
+        "C": "L'observation identifie une régularité, pas une division des tâches.",
+        "D": "Le choix des données pertinentes n'est pas l'objet principal de cette observation."
+      }
+    },
+    "CMP-14-022-02": {
+      "prompt": "Avant de réutiliser une méthode trouvée grâce à un motif, que faut-il vérifier ? (Une seule réponse correcte.)",
+      "feedback": {
+        "A": "Des ressemblances ne garantissent pas des conditions identiques.",
+        "B": "Une règle réutilisable accepte généralement des valeurs différentes.",
+        "C": "La longueur ne prouve pas la pertinence.",
+        "D": "Les cas limites doivent rester pris en compte."
+      }
+    },
+    "CMP-14-023-01": {
+      "prompt": "Pour calculer seulement une moyenne pondérée de notes, quelles données sont nécessaires parmi les suivantes ? (Plusieurs réponses correctes.)",
+      "feedback": {
+        "A": "Elles participent au numérateur.",
+        "B": "Ils pondèrent les notes et déterminent le dénominateur.",
+        "C": "Elle n'influence pas le calcul.",
+        "D": "Il identifie une personne mais ne change pas cette moyenne."
+      }
+    },
+    "CMP-14-023-02": {
+      "prompt": "Quel risque présente une abstraction qui omet la contrainte de dénominateur non nul ? (Une seule réponse correcte.)",
+      "feedback": {
+        "A": "La simplification ne garantit pas la validité.",
+        "B": "Le calcul reste une moyenne.",
+        "C": "Les coefficients définissent le dénominateur et les poids.",
+        "D": "Une contrainte essentielle a été supprimée."
+      }
+    },
+    "CMP-14-024-01": {
+      "prompt": "Quel pilier consiste principalement à préciser une suite d'étapes, des conditions et un arrêt ? (Une seule réponse correcte.)",
+      "feedback": {
+        "A": "Elle identifie les régularités avant ou pendant la conception.",
+        "B": "Elle choisit le modèle pertinent.",
+        "C": "Elle divise les responsabilités.",
+        "D": "Il s'agit de formaliser une procédure exécutable."
+      }
+    },
+    "CMP-14-024-02": {
+      "prompt": "Pour une moyenne pondérée avec coefficients non négatifs et entrées déjà validées, quelles étapes sont nécessaires au calcul général ? (Plusieurs réponses correctes.)",
+      "feedback": {
+        "A": "Cela écarte un dénominateur nul.",
+        "B": "Le résultat ne dépend pas de leur ordre.",
+        "C": "Ils constituent le numérateur.",
+        "D": "Ils constituent le dénominateur."
+      }
     }
   }
 }
